@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "8ff4e29cd021fea1",
+    "type": "split",
+    "children": [
+      {
+        "id": "70819da33f37a64e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c6f4c557a9ba4d2d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "concepts/Bed height.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bed height"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6bddc4978623e892",
+    "type": "split",
+    "children": [
+      {
+        "id": "2d9578d24ebcc868",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f423d2817a1f7ba4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3bd27c37d71a0df3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "af9c57753b24dad6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "60a11f9922582926",
+    "type": "split",
+    "children": [
+      {
+        "id": "ed400bc7e25c7108",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1c45d890eb53945c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "records/DEV-003-01.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for DEV-003-01"
+            }
+          },
+          {
+            "id": "29287395fb577af3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "records/DEV-003-01.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from DEV-003-01"
+            }
+          },
+          {
+            "id": "dff521de2296ebd0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3a67c5ccfe2de8c2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "51fc54b765f56fa2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "records/DEV-003-01.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of DEV-003-01"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c6f4c557a9ba4d2d",
+  "lastOpenFiles": [
+    "records/DEV-003-02.md",
+    "records/LOT-CEX-8842.md",
+    "records/GAP-01.md",
+    "_Index.md",
+    "records/Scale-down cation-exchange column.md",
+    "raw/RA-001_risk_assessment.docx",
+    "raw/PTP-001_transfer.docx",
+    "records/GAP-06.md",
+    "records/GAP-05.md",
+    "records/GAP-04.md",
+    "records/GAP-03.md",
+    "records/GAP-02.md",
+    "sources/RA-001.md",
+    "sources/PTP-001.md",
+    "records/Site-equivalency analysis.md",
+    "records/PPQ and batch strategy.md",
+    "raw/PCR-010_ufdf.docx",
+    "raw/PCP-010_ufdf.docx",
+    "records/Univariate ranging (Ultrafiltration - Diafiltration).md",
+    "references/SOP-2013.md",
+    "sources/PCR-010.md",
+    "sources/PCP-010.md",
+    "records/Bench-scale UF-DF model.md",
+    "concepts/Step yield (Ultrafiltration - Diafiltration).md",
+    "concepts/Buffer-exchange completeness.md",
+    "concepts/Transmembrane pressure.md",
+    "concepts/Number of diavolumes.md",
+    "concepts/Final DS concentration.md",
+    "references/AMV-3019.md",
+    "raw/PCR-009_virus_filtration.docx",
+    "raw/PCP-009_virus_filtration.docx",
+    "references/SOP-2012.md",
+    "raw/PCR-008_aex.docx",
+    "raw/PCP-008_aex.docx",
+    "raw/PCR-007_cex.docx",
+    "raw/PCP-007_cex.docx"
+  ]
+}
