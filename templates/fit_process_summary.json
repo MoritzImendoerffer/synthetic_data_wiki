@@ -1,0 +1,5386 @@
+{
+  "template": "process_summary",
+  "version": "1.0",
+  "wiki": "/home/moritz/Nextcloud/Datasets/nlp_reports/run_full_corpus/exports/wiki/wiki.json",
+  "pages": 175,
+  "documents": 20,
+  "facts": 1559,
+  "placed": 1081,
+  "unplaced": 478,
+  "unplaced_share": 0.30660679923027584,
+  "sections": [
+    {
+      "section_id": "scope",
+      "heading": "Scope and documents",
+      "facts": 216,
+      "share": 0.13855035279025016,
+      "routing_terms": [
+        "came",
+        "covers",
+        "every",
+        "facts",
+        "identifier",
+        "manufacturing",
+        "say",
+        "scale",
+        "scope",
+        "site",
+        "source",
+        "stated"
+      ],
+      "catch_all": false,
+      "dead": false,
+      "no_routing_terms": false,
+      "carried_by": [
+        {
+          "term": "source",
+          "facts": 148
+        },
+        {
+          "term": "scale",
+          "facts": 63
+        },
+        {
+          "term": "site",
+          "facts": 11
+        },
+        {
+          "term": "manufacturing",
+          "facts": 8
+        },
+        {
+          "term": "scope",
+          "facts": 8
+        },
+        {
+          "term": "covers",
+          "facts": 3
+        },
+        {
+          "term": "every",
+          "facts": 3
+        }
+      ],
+      "held_by_one_term": true
+    },
+    {
+      "section_id": "process",
+      "heading": "The process and its parameters",
+      "facts": 421,
+      "share": 0.27004490057729313,
+      "routing_terms": [
+        "acceptable",
+        "classification",
+        "describe",
+        "give",
+        "normal",
+        "operating",
+        "operation",
+        "order",
+        "proven",
+        "range",
+        "ranges",
+        "train",
+        "unit"
+      ],
+      "catch_all": false,
+      "dead": false,
+      "no_routing_terms": false,
+      "carried_by": [
+        {
+          "term": "unit",
+          "facts": 163
+        },
+        {
+          "term": "operating",
+          "facts": 137
+        },
+        {
+          "term": "range",
+          "facts": 133
+        },
+        {
+          "term": "operation",
+          "facts": 128
+        },
+        {
+          "term": "normal",
+          "facts": 49
+        },
+        {
+          "term": "acceptable",
+          "facts": 38
+        },
+        {
+          "term": "classification",
+          "facts": 38
+        },
+        {
+          "term": "proven",
+          "facts": 37
+        },
+        {
+          "term": "ranges",
+          "facts": 7
+        },
+        {
+          "term": "train",
+          "facts": 5
+        }
+      ],
+      "held_by_one_term": false
+    },
+    {
+      "section_id": "quality",
+      "heading": "Quality attributes and how they are controlled",
+      "facts": 245,
+      "share": 0.15715202052597818,
+      "routing_terms": [
+        "acceptance",
+        "affects",
+        "analytical",
+        "control",
+        "controlled",
+        "cqa",
+        "criteria",
+        "criterion",
+        "how",
+        "link",
+        "measures",
+        "quality",
+        "state",
+        "they"
+      ],
+      "catch_all": false,
+      "dead": false,
+      "no_routing_terms": false,
+      "carried_by": [
+        {
+          "term": "quality",
+          "facts": 187
+        },
+        {
+          "term": "analytical",
+          "facts": 32
+        },
+        {
+          "term": "acceptance",
+          "facts": 18
+        },
+        {
+          "term": "criterion",
+          "facts": 17
+        },
+        {
+          "term": "controlled",
+          "facts": 11
+        },
+        {
+          "term": "cqa",
+          "facts": 10
+        },
+        {
+          "term": "affects",
+          "facts": 7
+        },
+        {
+          "term": "control",
+          "facts": 6
+        },
+        {
+          "term": "measures",
+          "facts": 4
+        },
+        {
+          "term": "criteria",
+          "facts": 2
+        }
+      ],
+      "held_by_one_term": true
+    },
+    {
+      "section_id": "evidence",
+      "heading": "What the studies show",
+      "facts": 156,
+      "share": 0.10006414368184734,
+      "routing_terms": [
+        "behind",
+        "came",
+        "capability",
+        "clearance",
+        "cover",
+        "design",
+        "figures",
+        "quantitative",
+        "reported",
+        "show",
+        "they",
+        "what",
+        "yield"
+      ],
+      "catch_all": false,
+      "dead": false,
+      "no_routing_terms": false,
+      "carried_by": [
+        {
+          "term": "design",
+          "facts": 86
+        },
+        {
+          "term": "yield",
+          "facts": 68
+        },
+        {
+          "term": "clearance",
+          "facts": 9
+        },
+        {
+          "term": "capability",
+          "facts": 3
+        }
+      ],
+      "held_by_one_term": true
+    },
+    {
+      "section_id": "disagreements",
+      "heading": "Where the documents disagree",
+      "facts": 0,
+      "share": 0.0,
+      "routing_terms": [
+        "citations",
+        "different",
+        "disagree",
+        "dispute",
+        "every",
+        "list",
+        "place",
+        "says",
+        "state",
+        "subject",
+        "things",
+        "what"
+      ],
+      "catch_all": false,
+      "dead": true,
+      "no_routing_terms": false,
+      "carried_by": [],
+      "held_by_one_term": false
+    },
+    {
+      "section_id": "gaps",
+      "heading": "What these documents do not establish",
+      "facts": 43,
+      "share": 0.027581783194355357,
+      "routing_terms": [
+        "but",
+        "characterised",
+        "claim",
+        "establish",
+        "evidence",
+        "expect",
+        "find",
+        "here",
+        "level",
+        "made",
+        "mentioned",
+        "name",
+        "reader",
+        "set",
+        "single",
+        "states",
+        "these",
+        "what",
+        "without"
+      ],
+      "catch_all": false,
+      "dead": false,
+      "no_routing_terms": false,
+      "carried_by": [
+        {
+          "term": "set",
+          "facts": 40
+        },
+        {
+          "term": "claim",
+          "facts": 1
+        },
+        {
+          "term": "single",
+          "facts": 1
+        },
+        {
+          "term": "without",
+          "facts": 1
+        }
+      ],
+      "held_by_one_term": true
+    }
+  ],
+  "groups": [
+    {
+      "entity_type": "process parameter",
+      "predicate": "has assigned study type",
+      "facts": 35,
+      "example": "A-Mab concentration has assigned study type univariate. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "has characterization priority",
+      "facts": 35,
+      "example": "A-Mab concentration has characterization priority Low. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "has initial risk priority number",
+      "facts": 35,
+      "example": "A-Mab concentration has initial risk priority number 96. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "has prospective severity",
+      "facts": 35,
+      "example": "A-Mab concentration has prospective severity 4. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "has study type",
+      "facts": 35,
+      "example": "A-Mab concentration has study type univariate. [doc_pcp_006_viral_inactivation_d4455ccf]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "has coded factor letter",
+      "facts": 22,
+      "example": "Culture duration has coded factor letter E. (study Production Bioreactor designed experiments) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "is classified because",
+      "facts": 22,
+      "example": "A-Mab concentration is classified because No meaningful impact on the log-reduction or aggregate was observed. [doc_pcr_006_viral_inactivation_57b04fdc]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has response-surface coefficient",
+      "facts": 20,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has response-surface coefficient 0.28. (design response-surface CCD, step Cation Exchange Chromatography (Step 7), term A (protein load)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "is studied in",
+      "facts": 18,
+      "example": "Culture duration is studied in screening + RSM. [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has screening effect",
+      "facts": 17,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening effect 0.599. (design screening full factorial, step Cation Exchange Chromatography (Step 7), term A (protein load)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has centre-point %CV",
+      "facts": 8,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has centre-point %CV 5.58. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has centre-point mean",
+      "facts": 8,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has centre-point mean 0.771. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has centre-point standard deviation",
+      "facts": 8,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has centre-point standard deviation 0.043. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has response-surface model coefficient of determination",
+      "facts": 8,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has response-surface model coefficient of determination 0.975. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has screening model coefficient of determination",
+      "facts": 8,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening model coefficient of determination 0.973. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has response-surface model adjusted coefficient of determination",
+      "facts": 7,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has response-surface model adjusted coefficient of determination 0.949. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has response-surface model predicted coefficient of determination",
+      "facts": 7,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has response-surface model predicted coefficient of determination 0.823. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has screening model adjusted coefficient of determination",
+      "facts": 7,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening model adjusted coefficient of determination 0.939. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has screening model predicted coefficient of determination",
+      "facts": 7,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening model predicted coefficient of determination 0.869. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has value at nominal condition",
+      "facts": 7,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has value at nominal condition 0.73% HMW. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has lack-of-fit p-value",
+      "facts": 6,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has lack-of-fit p-value 0.158. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "transfer gap",
+      "predicate": "has status",
+      "facts": 6,
+      "example": "GAP-01 has status Open. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has disposition",
+      "facts": 5,
+      "example": "DEV-003-01 has disposition The run was retained. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has lack-of-fit F statistic",
+      "facts": 5,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has lack-of-fit F statistic 3.63. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "is characterized as",
+      "facts": 4,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) is characterized as the primary response of the study. [doc_pcp_007_cex_92ce8a39]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "is governed by",
+      "facts": 4,
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) is governed by the load/wash conductivity and the protein load. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "transfer gap",
+      "predicate": "has area",
+      "facts": 4,
+      "example": "GAP-01 has area Equipment. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "was detected during",
+      "facts": 3,
+      "example": "DEV-008-01 was detected during load-material charge-variant verification by icIEF (AMV-3013). [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has value at the worst case corner of the region",
+      "facts": 3,
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has value at the worst case corner of the region 3.53 log₁₀. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "is not",
+      "facts": 3,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) is not released specifications. [doc_pcp_007_cex_92ce8a39]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "governs",
+      "facts": 3,
+      "example": "Equil/Wash-1 conductivity governs the ionic environment in which weakly bound impurities are displaced. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has corrective action",
+      "facts": 2,
+      "example": "DEV-008-01 has corrective action a hold time limit on the neutralized cation exchange pool. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has root cause",
+      "facts": 2,
+      "example": "DEV-008-01 has root cause an extended neutralized hold of the cation exchange pool. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has active factors",
+      "facts": 2,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has active factors Protein load, elution pH and the elution stop-collect. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has worst case at",
+      "facts": 2,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has worst case at a high load combined with a high elution pH. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "shows no significant dependence on",
+      "facts": 2,
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) shows no significant dependence on the wash conductivity. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "material lot",
+      "predicate": "has acidic variant content",
+      "facts": 2,
+      "example": "LOT-CEX-8842 has acidic variant content 33.5%. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "material lot",
+      "predicate": "is",
+      "facts": 2,
+      "example": "LOT-CEX-8842 is not representative of the commercial feed. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "has cost of increasing",
+      "facts": 2,
+      "example": "Centrifugation (rcf) has cost of increasing a higher shear/lysis burden. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "has effect of increasing",
+      "facts": 2,
+      "example": "Centrifugation (rcf) has effect of increasing improves centrate clarity and reduces the solids load on the depth filter. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "entity_type": "process performance measure",
+      "predicate": "governs",
+      "facts": 2,
+      "example": "Buffer-exchange completeness governs Exchange into the final formulation buffer. [doc_pcp_010_ufdf_a1d7c8cd]"
+    },
+    {
+      "entity_type": "product",
+      "predicate": "has nominal titre",
+      "facts": 2,
+      "example": "A-Mab has nominal titre 4.37 g/L. [doc_pcmr_001_master_report_ee280d03]"
+    },
+    {
+      "entity_type": "transfer gap",
+      "predicate": "has impact",
+      "facts": 2,
+      "example": "GAP-02 has impact Method bias between sites could confound the comparability assessment. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "entity_type": "company",
+      "predicate": "sponsors",
+      "facts": 1,
+      "example": "Novacyte Biologics sponsors A-Mab drug substance. [doc_pcmp_001_master_plan_b21f7b88]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "does not resolve",
+      "facts": 1,
+      "example": "DEV-008-02 does not resolve differences in pool HCP smaller than that half-width. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has bias on acidic charge variants",
+      "facts": 1,
+      "example": "DEV-003-01 has bias on acidic charge variants 0.44 percentage points. (comparator screening centre-point SD of 1.09 points) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has bias on galactosylation",
+      "facts": 1,
+      "example": "DEV-003-01 has bias on galactosylation 0.31 points. (comparator centre-point SD of 0.48 points) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has delivered volume",
+      "facts": 1,
+      "example": "DEV-003-02 has delivered volume 11.50 % of working volume. (set-point 12 %) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has executed collection threshold",
+      "facts": 1,
+      "example": "DEV-008-02 has executed collection threshold 180 mAU. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has hold duration",
+      "facts": 1,
+      "example": "DEV-008-01 has hold duration 36 hours. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has observed pool HCP",
+      "facts": 1,
+      "example": "DEV-008-01 has observed pool HCP 150 ng/mg. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has offset in coded units",
+      "facts": 1,
+      "example": "DEV-003-01 has offset in coded units 0.108. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has offset",
+      "facts": 1,
+      "example": "DEV-003-01 has offset 6.5 mmHg below the offline reference. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has relative half-width of the 95 % confidence interval",
+      "facts": 1,
+      "example": "DEV-003-02 has relative half-width of the 95 % confidence interval 6.21 %. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has released pH",
+      "facts": 1,
+      "example": "DEV-008-03 has released pH 7.32. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has specified collection threshold",
+      "facts": 1,
+      "example": "DEV-008-02 has specified collection threshold 120 mAU. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has summary",
+      "facts": 1,
+      "example": "DEV-008-01 has summary Non-representative (deamidated) load in the first DoE execution. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has under-delivery",
+      "facts": 1,
+      "example": "DEV-003-02 has under-delivery 4.2 % of the scheduled volume. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has verification replicates",
+      "facts": 1,
+      "example": "DEV-003-02 has verification replicates 3 replicates under AMV-3010. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "has verification runs",
+      "facts": 1,
+      "example": "DEV-008-02 has verification runs 3 in total. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "involves equipment",
+      "facts": 1,
+      "example": "DEV-003-01 involves equipment EQ-BRX-205. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "entity_type": "deviation",
+      "predicate": "involves material lot",
+      "facts": 1,
+      "example": "DEV-003-02 involves material lot LOT-FED-3120. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "entity_type": "equipment",
+      "predicate": "has next calibration due",
+      "facts": 1,
+      "example": "EQ-BRX-205 has next calibration due 2026-06-14. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "declines with",
+      "facts": 1,
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) declines with increasing volumetric load. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "determines",
+      "facts": 1,
+      "example": "Eluate-pool HCP determines the impurity load presented to the cation- and anion-exchange steps. [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has assay share of pool-result variance",
+      "facts": 1,
+      "example": "Pool HCP (Anion Exchange Chromatography) has assay share of pool-result variance about 40%. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has highest point of the 95% predictive interval",
+      "facts": 1,
+      "example": "Pool HCP (Anion Exchange Chromatography) has highest point of the 95% predictive interval 29.0 ng/mg. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has lowest point of the 95% predictive interval",
+      "facts": 1,
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has lowest point of the 95% predictive interval 3.33 log₁₀. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "has margin at the worst case corner of the region",
+      "facts": 1,
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has margin at the worst case corner of the region 0.25 log₁₀. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "is further polished by",
+      "facts": 1,
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) is further polished by the anion-exchange step. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "is retained",
+      "facts": 1,
+      "example": "XMuLV log reduction factor (Small-Virus Retentive Filtration) is retained essentially completely. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "must meet its limit at",
+      "facts": 1,
+      "example": "Pool HCP (Anion Exchange Chromatography) must meet its limit at its own outlet. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "rises as",
+      "facts": 1,
+      "example": "Eluate-pool HCP rises as the elution pH is lowered. [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "entity_type": "in-process attribute",
+      "predicate": "rises with",
+      "facts": 1,
+      "example": "Eluate-pool HCP rises with protein load. [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "entity_type": "material lot",
+      "predicate": "has expiry",
+      "facts": 1,
+      "example": "LOT-FED-3120 has expiry 2026-09-30. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "entity_type": "material lot",
+      "predicate": "has released pH",
+      "facts": 1,
+      "example": "LOT-BUF-8815 has released pH 7.32. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "material lot",
+      "predicate": "met its release specification",
+      "facts": 1,
+      "example": "LOT-FED-3120 met its release specification the lot itself met its release specification. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "entity_type": "material lot",
+      "predicate": "was used on",
+      "facts": 1,
+      "example": "LOT-BUF-8815 was used on one screening run. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "costs",
+      "facts": 1,
+      "example": "Number of diavolumes costs longer process time. [doc_pcr_010_ufdf_9c6cbf71]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "has largest screening estimate",
+      "facts": 1,
+      "example": "Protein load (Anion Exchange Chromatography) has largest screening estimate 0.89 ng/mg on pool HCP. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "has load limit",
+      "facts": 1,
+      "example": "Filtration volume (load) has load limit 105 L/m². [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "has measured value",
+      "facts": 1,
+      "example": "Post-clarification turbidity has measured value 5 NTU. (basis observed, condition nominal) [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "improves",
+      "facts": 1,
+      "example": "Number of diavolumes improves the completeness of the buffer exchange. [doc_pcr_010_ufdf_9c6cbf71]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "is bounded above by",
+      "facts": 1,
+      "example": "Load pH is bounded above by the point at which the antibody itself begins to bind the resin. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "is confirmed by",
+      "facts": 1,
+      "example": "Filtration pressure is confirmed by the post-use filter-integrity test. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "is held below",
+      "facts": 1,
+      "example": "Filtration volume (load) is held below the load limit. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "raises",
+      "facts": 1,
+      "example": "Transmembrane pressure raises the permeate flux. [doc_pcr_010_ufdf_9c6cbf71]"
+    },
+    {
+      "entity_type": "process parameter",
+      "predicate": "sets",
+      "facts": 1,
+      "example": "Protein load (Anion Exchange Chromatography) sets the impurity mass challenge presented to a fixed volume of resin. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "entity_type": "process performance measure",
+      "predicate": "has value at nominal condition",
+      "facts": 1,
+      "example": "Depth-filter throughput has value at nominal condition Within capacity. (basis observed) [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "entity_type": "product",
+      "predicate": "delivers drug substance mass",
+      "facts": 1,
+      "example": "A-Mab delivers drug substance mass 54.6 kg. (basis approximate, concentration 75 g/L) [doc_pcmr_001_master_report_ee280d03]"
+    },
+    {
+      "entity_type": "product",
+      "predicate": "has characterized process parameters",
+      "facts": 1,
+      "example": "A-Mab has characterized process parameters 37 process parameters. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "entity_type": "product",
+      "predicate": "has critical process parameters",
+      "facts": 1,
+      "example": "A-Mab has critical process parameters 21. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "entity_type": "product",
+      "predicate": "has drug substance delivered",
+      "facts": 1,
+      "example": "A-Mab has drug substance delivered 54.6 kg. [doc_pcr_010_ufdf_9c6cbf71]"
+    },
+    {
+      "entity_type": "product",
+      "predicate": "has drug-substance CQAs",
+      "facts": 1,
+      "example": "A-Mab has drug-substance CQAs 10 drug-substance CQAs. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "entity_type": "product",
+      "predicate": "has drug-substance concentration",
+      "facts": 1,
+      "example": "A-Mab has drug-substance concentration 75 g/L. [doc_pcmr_001_master_report_ee280d03]"
+    },
+    {
+      "entity_type": "product",
+      "predicate": "has parameters affecting only process performance",
+      "facts": 1,
+      "example": "A-Mab has parameters affecting only process performance 16. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "entity_type": "product",
+      "predicate": "is produced by",
+      "facts": 1,
+      "example": "A-Mab is produced by fed-batch cell culture. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "entity_type": "product",
+      "predicate": "is",
+      "facts": 1,
+      "example": "A-Mab is a humanized IgG1 monoclonal antibody. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "entity_type": "transfer gap",
+      "predicate": "has description",
+      "facts": 1,
+      "example": "GAP-03 has description The Grafton commercial drug-substance facility and its utilities require qualification for A-Mab manufacture. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "entity_type": "univariate study",
+      "predicate": "evaluates",
+      "facts": 1,
+      "example": "Univariate ranging (Ultrafiltration / Diafiltration) evaluates 3 parameters. [doc_pcr_010_ufdf_9c6cbf71]"
+    },
+    {
+      "entity_type": "univariate study",
+      "predicate": "is assessed for effect on",
+      "facts": 1,
+      "example": "Univariate assessment (A-Mab concentration) is assessed for effect on the XMuLV log-reduction and aggregate. [doc_pcr_006_viral_inactivation_57b04fdc]"
+    },
+    {
+      "entity_type": "univariate study",
+      "predicate": "is not carried into the designed experiments because",
+      "facts": 1,
+      "example": "Univariate assessment (Initial viable cell concentration) is not carried into the designed experiments because it acts on the culture through the length of the growth phase. [doc_pcp_003_bioreactor_78f59cca]"
+    }
+  ],
+  "candidates": [
+    {
+      "term": "exchange",
+      "captures": 125,
+      "entity_types": [
+        "deviation",
+        "in-process attribute",
+        "process parameter",
+        "process performance measure"
+      ],
+      "example": "DEV-008-01 has root cause an extended neutralized hold of the cation exchange pool. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "chromatography",
+      "captures": 120,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) is not released specifications. [doc_pcp_007_cex_92ce8a39]"
+    },
+    {
+      "term": "pool",
+      "captures": 108,
+      "entity_types": [
+        "deviation",
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "DEV-008-01 has root cause an extended neutralized hold of the cation exchange pool. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "load",
+      "captures": 84,
+      "entity_types": [
+        "deviation",
+        "in-process attribute",
+        "material lot",
+        "process parameter"
+      ],
+      "example": "DEV-008-01 has summary Non-representative (deamidated) load in the first DoE execution. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "factor",
+      "captures": 82,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has centre-point mean 4.9. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "hcp",
+      "captures": 74,
+      "entity_types": [
+        "deviation",
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "DEV-008-01 has observed pool HCP 150 ng/mg. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "eluate",
+      "captures": 73,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) is not released specifications. [doc_pcp_007_cex_92ce8a39]"
+    },
+    {
+      "term": "priority",
+      "captures": 70,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "A-Mab concentration has initial risk priority number 96. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "term": "type",
+      "captures": 70,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "A-Mab concentration has study type univariate. [doc_pcp_006_viral_inactivation_d4455ccf]"
+    },
+    {
+      "term": "anion",
+      "captures": 65,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Eluate-pool HCP determines the impurity load presented to the cation- and anion-exchange steps. [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "coefficient",
+      "captures": 64,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening model coefficient of determination 0.973. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "log",
+      "captures": 62,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter",
+        "univariate study"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has centre-point mean 4.9. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "reduction",
+      "captures": 62,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter",
+        "univariate study"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has centre-point mean 4.9. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "cation",
+      "captures": 60,
+      "entity_types": [
+        "deviation",
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "DEV-008-01 has root cause an extended neutralized hold of the cation exchange pool. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "screening",
+      "captures": 59,
+      "entity_types": [
+        "in-process attribute",
+        "material lot",
+        "process parameter"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening model coefficient of determination 0.973. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "multivariate",
+      "captures": 48,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Basal medium concentration has study type multivariate. (step Production Bioreactor) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "ph",
+      "captures": 46,
+      "entity_types": [
+        "deviation",
+        "in-process attribute",
+        "material lot",
+        "process parameter"
+      ],
+      "example": "DEV-008-03 has released pH 7.32. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "response",
+      "captures": 45,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) is characterized as the primary response of the study. [doc_pcp_007_cex_92ce8a39]"
+    },
+    {
+      "term": "determination",
+      "captures": 44,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening model coefficient of determination 0.973. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "filtration",
+      "captures": 44,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) is not released specifications. [doc_pcp_009_virus_filtration_10c80e5c]"
+    },
+    {
+      "term": "model",
+      "captures": 44,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening model coefficient of determination 0.973. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "number",
+      "captures": 42,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "A-Mab concentration has initial risk priority number 96. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "term": "surface",
+      "captures": 42,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has response-surface model coefficient of determination 0.975. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "initial",
+      "captures": 41,
+      "entity_types": [
+        "process parameter",
+        "univariate study"
+      ],
+      "example": "A-Mab concentration has initial risk priority number 96. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "term": "deviation",
+      "captures": 38,
+      "entity_types": [
+        "deviation",
+        "in-process attribute"
+      ],
+      "example": "DEV-003-01 has offset 6.5 mmHg below the offline reference. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "mvm",
+      "captures": 37,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has centre-point mean 4.9. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "risk",
+      "captures": 36,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "A-Mab concentration has initial risk priority number 96. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "term": "assigned",
+      "captures": 35,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "A-Mab concentration has assigned study type univariate. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "term": "characterization",
+      "captures": 35,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "A-Mab concentration has characterization priority Low. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "term": "prospective",
+      "captures": 35,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "A-Mab concentration has prospective severity 4. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "term": "severity",
+      "captures": 35,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "A-Mab concentration has prospective severity 4. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "term": "elution",
+      "captures": 32,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has active factors Protein load, elution pH and the elution stop-collect. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "dev",
+      "captures": 30,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has offset 6.5 mmHg below the offline reference. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "point",
+      "captures": 28,
+      "entity_types": [
+        "deviation",
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "DEV-003-02 has disposition the batch remains a valid centre point and it was retained. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "protein",
+      "captures": 28,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has active factors Protein load, elution pH and the elution stop-collect. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "virus",
+      "captures": 28,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) is not released specifications. [doc_pcp_009_virus_filtration_10c80e5c]"
+    },
+    {
+      "term": "conductivity",
+      "captures": 27,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) shows no significant dependence on the wash conductivity. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "retentive",
+      "captures": 27,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) is not released specifications. [doc_pcp_009_virus_filtration_10c80e5c]"
+    },
+    {
+      "term": "small",
+      "captures": 27,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) is not released specifications. [doc_pcp_009_virus_filtration_10c80e5c]"
+    },
+    {
+      "term": "univariate",
+      "captures": 27,
+      "entity_types": [
+        "process parameter",
+        "univariate study"
+      ],
+      "example": "A-Mab concentration has study type univariate. [doc_pcp_006_viral_inactivation_d4455ccf]"
+    },
+    {
+      "term": "aggregate",
+      "captures": 26,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter",
+        "univariate study"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) is not released specifications. [doc_pcp_007_cex_92ce8a39]"
+    },
+    {
+      "term": "culture",
+      "captures": 26,
+      "entity_types": [
+        "process parameter",
+        "product",
+        "univariate study"
+      ],
+      "example": "Culture duration has study type multivariate. (step Production Bioreactor) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "centre",
+      "captures": 25,
+      "entity_types": [
+        "deviation",
+        "in-process attribute"
+      ],
+      "example": "DEV-003-02 has disposition the batch remains a valid centre point and it was retained. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "because",
+      "captures": 23,
+      "entity_types": [
+        "process parameter",
+        "univariate study"
+      ],
+      "example": "A-Mab concentration is classified because No meaningful impact on the log-reduction or aggregate was observed. [doc_pcr_006_viral_inactivation_57b04fdc]"
+    },
+    {
+      "term": "coded",
+      "captures": 23,
+      "entity_types": [
+        "deviation",
+        "process parameter"
+      ],
+      "example": "DEV-003-01 has offset in coded units 0.108. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "doe",
+      "captures": 23,
+      "entity_types": [
+        "deviation",
+        "process parameter"
+      ],
+      "example": "DEV-008-01 has summary Non-representative (deamidated) load in the first DoE execution. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "effect",
+      "captures": 23,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter",
+        "univariate study"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening effect 0.599. (design screening full factorial, step Cation Exchange Chromatography (Step 7), term A (protein load)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "xmulv",
+      "captures": 23,
+      "entity_types": [
+        "in-process attribute",
+        "univariate study"
+      ],
+      "example": "XMuLV log reduction factor (Anion Exchange Chromatography) has centre-point mean 6.63. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "classified",
+      "captures": 22,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "A-Mab concentration is classified because No meaningful impact on the log-reduction or aggregate was observed. [doc_pcr_006_viral_inactivation_57b04fdc]"
+    },
+    {
+      "term": "letter",
+      "captures": 22,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Culture duration has coded factor letter E. (study Production Bioreactor designed experiments) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "concentration",
+      "captures": 21,
+      "entity_types": [
+        "process parameter",
+        "product",
+        "univariate study"
+      ],
+      "example": "A-Mab concentration has study type univariate. [doc_pcp_006_viral_inactivation_d4455ccf]"
+    },
+    {
+      "term": "mab",
+      "captures": 20,
+      "entity_types": [
+        "company",
+        "process parameter",
+        "product",
+        "transfer gap",
+        "univariate study"
+      ],
+      "example": "Novacyte Biologics sponsors A-Mab drug substance. [doc_pcmp_001_master_plan_b21f7b88]"
+    },
+    {
+      "term": "buffer",
+      "captures": 19,
+      "entity_types": [
+        "deviation",
+        "in-process attribute",
+        "process parameter",
+        "process performance measure"
+      ],
+      "example": "DEV-008-03 was detected during buffer release testing per SOP-2103. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "008",
+      "captures": 18,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has summary Non-representative (deamidated) load in the first DoE execution. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "studied",
+      "captures": 18,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Culture duration is studied in screening + RSM. [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "volume",
+      "captures": 18,
+      "entity_types": [
+        "deviation",
+        "process parameter"
+      ],
+      "example": "DEV-003-02 has under-delivery 4.2 % of the scheduled volume. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "wash",
+      "captures": 18,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) shows no significant dependence on the wash conductivity. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "high",
+      "captures": 17,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has worst case at a high load combined with a high elution pH. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "rsm",
+      "captures": 17,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Culture duration is studied in screening + RSM. [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "low",
+      "captures": 16,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Eluate-pool HCP has worst case at a high load at a low elution pH. [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "01",
+      "captures": 15,
+      "entity_types": [
+        "deviation",
+        "transfer gap"
+      ],
+      "example": "DEV-003-01 has offset 6.5 mmHg below the offline reference. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "96",
+      "captures": 15,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "A-Mab concentration has initial risk priority number 96. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "term": "collect",
+      "captures": 15,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has active factors Protein load, elution pH and the elution stop-collect. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "pressure",
+      "captures": 15,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Filtration pressure has study type multivariate. [doc_pcp_009_virus_filtration_10c80e5c]"
+    },
+    {
+      "term": "temperature",
+      "captures": 15,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Culture temperature has study type multivariate. (step Production Bioreactor) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "02",
+      "captures": 14,
+      "entity_types": [
+        "deviation",
+        "transfer gap"
+      ],
+      "example": "DEV-003-02 has under-delivery 4.2 % of the scheduled volume. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "adjusted",
+      "captures": 14,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening model adjusted coefficient of determination 0.939. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "dissolved",
+      "captures": 14,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Dissolved CO2 (pCO2) has study type multivariate. (step Production Bioreactor) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "predicted",
+      "captures": 14,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening model predicted coefficient of determination 0.869. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "filter",
+      "captures": 13,
+      "entity_types": [
+        "process parameter",
+        "process performance measure"
+      ],
+      "example": "Centrifugation (rcf) is classified because it governs recovery, centrate/ filtrate clarity and filter capacity. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "flow",
+      "captures": 13,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Elution flow rate has study type univariate. [doc_pcp_007_cex_92ce8a39]"
+    },
+    {
+      "term": "gap",
+      "captures": 13,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-01 has area Equipment. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "rate",
+      "captures": 13,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Elution flow rate has study type univariate. [doc_pcp_007_cex_92ce8a39]"
+    },
+    {
+      "term": "transfer",
+      "captures": 13,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-01 has area Equipment. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "003",
+      "captures": 12,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has offset 6.5 mmHg below the offline reference. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "fit",
+      "captures": 12,
+      "entity_types": [
+        "in-process attribute",
+        "transfer gap"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has lack-of-fit p-value 0.158. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "depth",
+      "captures": 11,
+      "entity_types": [
+        "process parameter",
+        "process performance measure"
+      ],
+      "example": "Centrifugation (rcf) has effect of increasing improves centrate clarity and reduces the solids load on the depth filter. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "governs",
+      "captures": 11,
+      "entity_types": [
+        "process parameter",
+        "process performance measure"
+      ],
+      "example": "Centrifugation (rcf) is classified because it governs recovery, centrate/ filtrate clarity and filter capacity. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "lack",
+      "captures": 11,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has lack-of-fit p-value 0.158. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "medium",
+      "captures": 11,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Basal medium concentration has study type multivariate. (step Production Bioreactor) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "hold",
+      "captures": 10,
+      "entity_types": [
+        "deviation",
+        "process parameter"
+      ],
+      "example": "DEV-008-01 has root cause an extended neutralized hold of the cation exchange pool. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "material",
+      "captures": 10,
+      "entity_types": [
+        "deviation",
+        "material lot"
+      ],
+      "example": "DEV-003-02 involves material lot LOT-FED-3120. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "nominal",
+      "captures": 10,
+      "entity_types": [
+        "in-process attribute",
+        "process performance measure",
+        "product"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has value at nominal condition 0.73% HMW. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "03",
+      "captures": 9,
+      "entity_types": [
+        "deviation",
+        "transfer gap"
+      ],
+      "example": "DEV-008-03 was detected during buffer release testing per SOP-2103. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "10",
+      "captures": 9,
+      "entity_types": [
+        "process parameter",
+        "product"
+      ],
+      "example": "Culture pH has prospective severity 10. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "term": "duration",
+      "captures": 9,
+      "entity_types": [
+        "deviation",
+        "process parameter"
+      ],
+      "example": "DEV-008-01 has hold duration 36 hours. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "lot",
+      "captures": 9,
+      "entity_types": [
+        "deviation",
+        "material lot"
+      ],
+      "example": "DEV-003-02 involves material lot LOT-FED-3120. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "performance",
+      "captures": 9,
+      "entity_types": [
+        "process parameter",
+        "process performance measure",
+        "product"
+      ],
+      "example": "Bed height is classified because no meaningful impact on the CQAs or on performance was observed. [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "post",
+      "captures": 9,
+      "entity_types": [
+        "deviation",
+        "process parameter"
+      ],
+      "example": "DEV-008-02 was detected during post-execution pool-fraction reconciliation (AMV-3012). [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "time",
+      "captures": 9,
+      "entity_types": [
+        "deviation",
+        "process parameter"
+      ],
+      "example": "DEV-008-01 has corrective action a hold time limit on the neutralized cation exchange pool. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "cell",
+      "captures": 8,
+      "entity_types": [
+        "process parameter",
+        "product",
+        "univariate study"
+      ],
+      "example": "Initial viable cell conc. has study type univariate. (step Production Bioreactor) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "centrifugation",
+      "captures": 8,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Centrifugation (rcf) has study type univariate. (step Harvest and Clarification) [doc_pcp_004_harvest_35fd0c1e]"
+    },
+    {
+      "term": "co2",
+      "captures": 8,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Dissolved CO2 (pCO2) has study type multivariate. (step Production Bioreactor) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "condition",
+      "captures": 8,
+      "entity_types": [
+        "in-process attribute",
+        "process performance measure"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has value at nominal condition 0.73% HMW. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "cv",
+      "captures": 8,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has centre-point %CV 5.58. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "diavolumes",
+      "captures": 8,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Number of diavolumes has study type univariate. [doc_pcp_010_ufdf_a1d7c8cd]"
+    },
+    {
+      "term": "equil",
+      "captures": 8,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Equil/Wash-1 conductivity has study type multivariate. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "feed",
+      "captures": 8,
+      "entity_types": [
+        "material lot",
+        "process parameter"
+      ],
+      "example": "LOT-CEX-8842 is not representative of the commercial feed. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "inactivation",
+      "captures": 8,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Inactivation pH has study type multivariate. [doc_pcp_006_viral_inactivation_d4455ccf]"
+    },
+    {
+      "term": "mean",
+      "captures": 8,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has centre-point mean 0.771. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "osmolality",
+      "captures": 8,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Osmolality has study type multivariate. (step Production Bioreactor) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "pco2",
+      "captures": 8,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Dissolved CO2 (pCO2) has study type multivariate. (step Production Bioreactor) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "rcf",
+      "captures": 8,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Centrifugation (rcf) has study type univariate. (step Harvest and Clarification) [doc_pcp_004_harvest_35fd0c1e]"
+    },
+    {
+      "term": "standard",
+      "captures": 8,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has centre-point standard deviation 0.043. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "stop",
+      "captures": 8,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has active factors Protein load, elution pH and the elution stop-collect. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "turbidity",
+      "captures": 8,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Depth filter load has cost of increasing raises filtrate turbidity and the risk of particulate breakthrough. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "448",
+      "captures": 7,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Culture duration has initial risk priority number 448. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "term": "700",
+      "captures": 7,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Filtration pressure has initial risk priority number 700. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "term": "clarification",
+      "captures": 7,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Post-clarification turbidity has study type univariate. (step Harvest and Clarification) [doc_pcp_004_harvest_35fd0c1e]"
+    },
+    {
+      "term": "end",
+      "captures": 7,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "End of pool collect has study type multivariate. (step Protein A Chromatography) [doc_pcp_005_protein_a_526421aa]"
+    },
+    {
+      "term": "final",
+      "captures": 7,
+      "entity_types": [
+        "process parameter",
+        "process performance measure"
+      ],
+      "example": "Final DS concentration has study type univariate. [doc_pcp_010_ufdf_a1d7c8cd]"
+    },
+    {
+      "term": "mg",
+      "captures": 7,
+      "entity_types": [
+        "deviation",
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "DEV-008-01 has observed pool HCP 150 ng/mg. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "ng",
+      "captures": 7,
+      "entity_types": [
+        "deviation",
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "DEV-008-01 has observed pool HCP 150 ng/mg. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "transmembrane",
+      "captures": 7,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Transmembrane pressure has study type univariate. [doc_pcp_010_ufdf_a1d7c8cd]"
+    },
+    {
+      "term": "viable",
+      "captures": 7,
+      "entity_types": [
+        "process parameter",
+        "univariate study"
+      ],
+      "example": "Initial viable cell conc. has study type univariate. (step Production Bioreactor) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "336",
+      "captures": 6,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has centre-point standard deviation 0.336. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "basal",
+      "captures": 6,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Basal medium concentration has study type multivariate. (step Production Bioreactor) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "bed",
+      "captures": 6,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Bed height has study type univariate. (step Protein A Chromatography) [doc_pcp_005_protein_a_526421aa]"
+    },
+    {
+      "term": "case",
+      "captures": 6,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has worst case at a high load combined with a high elution pH. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "conc",
+      "captures": 6,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Initial viable cell conc. has study type univariate. (step Production Bioreactor) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "drug",
+      "captures": 6,
+      "entity_types": [
+        "company",
+        "product",
+        "transfer gap"
+      ],
+      "example": "Novacyte Biologics sponsors A-Mab drug substance. [doc_pcmp_001_master_plan_b21f7b88]"
+    },
+    {
+      "term": "ds",
+      "captures": 6,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Final DS concentration has study type univariate. [doc_pcp_010_ufdf_a1d7c8cd]"
+    },
+    {
+      "term": "height",
+      "captures": 6,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Bed height has study type univariate. (step Protein A Chromatography) [doc_pcp_005_protein_a_526421aa]"
+    },
+    {
+      "term": "nutrient",
+      "captures": 6,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Nutrient feed-1 volume has study type multivariate. (step Production Bioreactor) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "oxygen",
+      "captures": 6,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Dissolved oxygen has study type multivariate. (step Production Bioreactor) [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "status",
+      "captures": 6,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-01 has status Open. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "substance",
+      "captures": 6,
+      "entity_types": [
+        "company",
+        "product",
+        "transfer gap"
+      ],
+      "example": "Novacyte Biologics sponsors A-Mab drug substance. [doc_pcmp_001_master_plan_b21f7b88]"
+    },
+    {
+      "term": "worst",
+      "captures": 6,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has worst case at a high load combined with a high elution pH. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "area",
+      "captures": 5,
+      "entity_types": [
+        "process parameter",
+        "transfer gap"
+      ],
+      "example": "Depth filter load has effect of increasing reduces the required filter area. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "characterized",
+      "captures": 5,
+      "entity_types": [
+        "in-process attribute",
+        "product"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) is characterized as the primary response of the study. [doc_pcp_007_cex_92ce8a39]"
+    },
+    {
+      "term": "clarity",
+      "captures": 5,
+      "entity_types": [
+        "process parameter",
+        "process performance measure"
+      ],
+      "example": "Centrifugation (rcf) is classified because it governs recovery, centrate/ filtrate clarity and filter capacity. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "disposition",
+      "captures": 5,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has disposition The run was retained. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "impact",
+      "captures": 5,
+      "entity_types": [
+        "process parameter",
+        "transfer gap"
+      ],
+      "example": "A-Mab concentration is classified because No meaningful impact on the log-reduction or aggregate was observed. [doc_pcr_006_viral_inactivation_57b04fdc]"
+    },
+    {
+      "term": "increasing",
+      "captures": 5,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) declines with increasing volumetric load. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "largest",
+      "captures": 5,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Culture duration is classified because since it carries the largest. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "released",
+      "captures": 5,
+      "entity_types": [
+        "deviation",
+        "in-process attribute",
+        "material lot"
+      ],
+      "example": "DEV-008-03 has released pH 7.32. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "since",
+      "captures": 5,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Culture duration is classified because since it carries the largest. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "statistic",
+      "captures": 5,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has lack-of-fit F statistic 3.63. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "verification",
+      "captures": 5,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-02 has verification replicates 3 replicates under AMV-3010. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "13",
+      "captures": 4,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has centre-point %CV 13.9. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "54",
+      "captures": 4,
+      "entity_types": [
+        "in-process attribute",
+        "product"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) has value at nominal condition approximately 5.54 log₁₀. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "approximately",
+      "captures": 4,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has value at nominal condition approximately 0.77% HMW. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "assessment",
+      "captures": 4,
+      "entity_types": [
+        "process parameter",
+        "transfer gap",
+        "univariate study"
+      ],
+      "example": "Initial viable cell conc. is classified because because the univariate assessment. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "capacity",
+      "captures": 4,
+      "entity_types": [
+        "process parameter",
+        "process performance measure"
+      ],
+      "example": "Centrifugation (rcf) is classified because it governs recovery, centrate/ filtrate clarity and filter capacity. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "cex",
+      "captures": 4,
+      "entity_types": [
+        "material lot"
+      ],
+      "example": "LOT-CEX-8842 has acidic variant content 33.5%. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "corner",
+      "captures": 4,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has value at the worst case corner of the region 3.53 log₁₀. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "cpp",
+      "captures": 4,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Equil/Wash-1 conductivity is classified because Equilibration and wash-1 conductivity is a WC-CPP because. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "fed",
+      "captures": 4,
+      "entity_types": [
+        "deviation",
+        "material lot",
+        "product"
+      ],
+      "example": "DEV-003-02 involves material lot LOT-FED-3120. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "filtrate",
+      "captures": 4,
+      "entity_types": [
+        "process parameter",
+        "process performance measure"
+      ],
+      "example": "Centrifugation (rcf) is classified because it governs recovery, centrate/ filtrate clarity and filter capacity. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "governed",
+      "captures": 4,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) is governed by the load/wash conductivity and the protein load. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "limit",
+      "captures": 4,
+      "entity_types": [
+        "deviation",
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "DEV-008-01 has corrective action a hold time limit on the neutralized cation exchange pool. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "observed",
+      "captures": 4,
+      "entity_types": [
+        "deviation",
+        "process parameter"
+      ],
+      "example": "DEV-008-01 has observed pool HCP 150 ng/mg. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "open",
+      "captures": 4,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-01 has status Open. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "region",
+      "captures": 4,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has value at the worst case corner of the region 3.53 log₁₀. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "retained",
+      "captures": 4,
+      "entity_types": [
+        "deviation",
+        "in-process attribute"
+      ],
+      "example": "DEV-003-01 has disposition The run was retained. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "wc",
+      "captures": 4,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Equil/Wash-1 conductivity is classified because Equilibration and wash-1 conductivity is a WC-CPP because. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "21",
+      "captures": 3,
+      "entity_types": [
+        "deviation",
+        "material lot",
+        "product"
+      ],
+      "example": "DEV-003-02 has relative half-width of the 95 % confidence interval 6.21 %. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "3120",
+      "captures": 3,
+      "entity_types": [
+        "deviation",
+        "material lot"
+      ],
+      "example": "DEV-003-02 involves material lot LOT-FED-3120. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "37",
+      "captures": 3,
+      "entity_types": [
+        "product"
+      ],
+      "example": "A-Mab has nominal titre 4.37 g/L. [doc_pcmr_001_master_report_ee280d03]"
+    },
+    {
+      "term": "63",
+      "captures": 3,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has lack-of-fit F statistic 3.63. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "95",
+      "captures": 3,
+      "entity_types": [
+        "deviation",
+        "in-process attribute"
+      ],
+      "example": "DEV-003-02 has relative half-width of the 95 % confidence interval 6.21 %. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "acidic",
+      "captures": 3,
+      "entity_types": [
+        "deviation",
+        "material lot"
+      ],
+      "example": "DEV-003-01 has bias on acidic charge variants 0.44 percentage points. (comparator screening centre-point SD of 1.09 points) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "active",
+      "captures": 3,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has active factors Protein load, elution pH and the elution stop-collect. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "amv",
+      "captures": 3,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-02 has verification replicates 3 replicates under AMV-3010. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "bias",
+      "captures": 3,
+      "entity_types": [
+        "deviation",
+        "transfer gap"
+      ],
+      "example": "DEV-003-01 has bias on acidic charge variants 0.44 percentage points. (comparator screening centre-point SD of 1.09 points) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "centrate",
+      "captures": 3,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Centrifugation (rcf) is classified because it governs recovery, centrate/ filtrate clarity and filter capacity. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "cqas",
+      "captures": 3,
+      "entity_types": [
+        "process parameter",
+        "product"
+      ],
+      "example": "Bed height is classified because no meaningful impact on the CQAs or on performance was observed. [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "detected",
+      "captures": 3,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 was detected during load-material charge-variant verification by icIEF (AMV-3013). [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "equipment",
+      "captures": 3,
+      "entity_types": [
+        "deviation",
+        "equipment",
+        "transfer gap"
+      ],
+      "example": "DEV-003-01 involves equipment EQ-BRX-205. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "facility",
+      "captures": 3,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-03 has area Facility. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "impurity",
+      "captures": 3,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Eluate-pool HCP determines the impurity load presented to the cation- and anion-exchange steps. [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "interval",
+      "captures": 3,
+      "entity_types": [
+        "deviation",
+        "in-process attribute"
+      ],
+      "example": "DEV-003-02 has relative half-width of the 95 % confidence interval 6.21 %. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "itself",
+      "captures": 3,
+      "entity_types": [
+        "material lot",
+        "process parameter"
+      ],
+      "example": "LOT-FED-3120 met its release specification the lot itself met its release specification. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "meaningful",
+      "captures": 3,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "A-Mab concentration is classified because No meaningful impact on the log-reduction or aggregate was observed. [doc_pcr_006_viral_inactivation_57b04fdc]"
+    },
+    {
+      "term": "measure",
+      "captures": 3,
+      "entity_types": [
+        "process performance measure"
+      ],
+      "example": "Buffer-exchange completeness governs Exchange into the final formulation buffer. [doc_pcp_010_ufdf_a1d7c8cd]"
+    },
+    {
+      "term": "presented",
+      "captures": 3,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Eluate-pool HCP determines the impurity load presented to the cation- and anion-exchange steps. [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "primary",
+      "captures": 3,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) is characterized as the primary response of the study. [doc_pcp_007_cex_92ce8a39]"
+    },
+    {
+      "term": "release",
+      "captures": 3,
+      "entity_types": [
+        "deviation",
+        "material lot"
+      ],
+      "example": "DEV-008-03 was detected during buffer release testing per SOP-2103. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "representative",
+      "captures": 3,
+      "entity_types": [
+        "deviation",
+        "material lot"
+      ],
+      "example": "DEV-008-01 has summary Non-representative (deamidated) load in the first DoE execution. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "significant",
+      "captures": 3,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) shows no significant dependence on the wash conductivity. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "variant",
+      "captures": 3,
+      "entity_types": [
+        "deviation",
+        "material lot"
+      ],
+      "example": "DEV-008-01 was detected during load-material charge-variant verification by icIEF (AMV-3013). [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "04",
+      "captures": 2,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-04 has area Materials. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "05",
+      "captures": 2,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-05 has area Process. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "06",
+      "captures": 2,
+      "entity_types": [
+        "equipment",
+        "transfer gap"
+      ],
+      "example": "EQ-BRX-205 has next calibration due 2026-06-14. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "11",
+      "captures": 2,
+      "entity_types": [
+        "deviation",
+        "in-process attribute"
+      ],
+      "example": "DEV-003-02 has delivered volume 11.50 % of working volume. (set-point 12 %) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "116",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has screening effect 116. (design screening full factorial, step Cation Exchange Chromatography (Step 7), term A (protein load)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "134",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has value at nominal condition approximately 134 ng/mg. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "16",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute",
+        "product"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has response-surface coefficient -16.3. (design response-surface CCD, step Cation Exchange Chromatography (Step 7), term AB (load x conductivity)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "18",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has centre-point standard deviation 18.7. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "19",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has response-surface coefficient 6.19. (design response-surface CCD, step Anion Exchange Chromatography (Step 8), term B (equil/wash-1 conductivity)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "2026",
+      "captures": 2,
+      "entity_types": [
+        "equipment",
+        "material lot"
+      ],
+      "example": "EQ-BRX-205 has next calibration due 2026-06-14. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "205",
+      "captures": 2,
+      "entity_types": [
+        "deviation",
+        "equipment"
+      ],
+      "example": "DEV-003-01 involves equipment EQ-BRX-205. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "31",
+      "captures": 2,
+      "entity_types": [
+        "deviation",
+        "in-process attribute"
+      ],
+      "example": "DEV-003-01 has bias on galactosylation 0.31 points. (comparator centre-point SD of 0.48 points) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "32",
+      "captures": 2,
+      "entity_types": [
+        "deviation",
+        "material lot"
+      ],
+      "example": "DEV-008-03 has released pH 7.32. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "33",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute",
+        "material lot"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has lowest point of the 95% predictive interval 3.33 log₁₀. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "34",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening effect 0.34. (design screening full factorial, step Cation Exchange Chromatography (Step 7), term C (elution pH)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "564",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has value at nominal condition 7,564 ng/mg. (basis observed) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "869",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening model predicted coefficient of determination 0.869. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "8815",
+      "captures": 2,
+      "entity_types": [
+        "material lot"
+      ],
+      "example": "LOT-BUF-8815 has released pH 7.32. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "8842",
+      "captures": 2,
+      "entity_types": [
+        "material lot"
+      ],
+      "example": "LOT-CEX-8842 has acidic variant content 33.5%. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "8851",
+      "captures": 2,
+      "entity_types": [
+        "material lot"
+      ],
+      "example": "LOT-CEX-8851 has acidic variant content 21.0%. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "932",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has response-surface model predicted coefficient of determination 0.932. (design response surface, step Protein A Chromatography) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "939",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening model adjusted coefficient of determination 0.939. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "966",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has response-surface model coefficient of determination 0.966. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "973",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening model coefficient of determination 0.973. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "action",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has corrective action a hold time limit on the neutralized cation exchange pool. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "antibody",
+      "captures": 2,
+      "entity_types": [
+        "process parameter",
+        "product"
+      ],
+      "example": "Load pH is bounded above by the point at which the antibody itself begins to bind the resin. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "batch",
+      "captures": 2,
+      "entity_types": [
+        "deviation",
+        "product"
+      ],
+      "example": "DEV-003-02 has disposition the batch remains a valid centre point and it was retained. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "brx",
+      "captures": 2,
+      "entity_types": [
+        "deviation",
+        "equipment"
+      ],
+      "example": "DEV-003-01 involves equipment EQ-BRX-205. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "buf",
+      "captures": 2,
+      "entity_types": [
+        "material lot"
+      ],
+      "example": "LOT-BUF-8815 has released pH 7.32. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "carries",
+      "captures": 2,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Culture duration is classified because since it carries the largest. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "cause",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has root cause an extended neutralized hold of the cation exchange pool. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "charge",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has bias on acidic charge variants 0.44 percentage points. (comparator screening centre-point SD of 1.09 points) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "collection",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 has executed collection threshold 180 mAU. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "commercial",
+      "captures": 2,
+      "entity_types": [
+        "material lot",
+        "transfer gap"
+      ],
+      "example": "LOT-CEX-8842 is not representative of the commercial feed. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "completeness",
+      "captures": 2,
+      "entity_types": [
+        "process parameter",
+        "process performance measure"
+      ],
+      "example": "Number of diavolumes improves the completeness of the buffer exchange. [doc_pcr_010_ufdf_9c6cbf71]"
+    },
+    {
+      "term": "content",
+      "captures": 2,
+      "entity_types": [
+        "material lot"
+      ],
+      "example": "LOT-CEX-8842 has acidic variant content 33.5%. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "corrective",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has corrective action a hold time limit on the neutralized cation exchange pool. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "cost",
+      "captures": 2,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Centrifugation (rcf) has cost of increasing a higher shear/lysis burden. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "delivered",
+      "captures": 2,
+      "entity_types": [
+        "deviation",
+        "product"
+      ],
+      "example": "DEV-003-02 has delivered volume 11.50 % of working volume. (set-point 12 %) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "dependence",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) shows no significant dependence on the wash conductivity. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "dominant",
+      "captures": 2,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Culture pH is classified because since it is the dominant parameter. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "endpoint",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-03 has root cause a titration endpoint error at buffer preparation. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "environment",
+      "captures": 2,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Equil/Wash-1 conductivity governs the ionic environment in which weakly bound impurities are displaced. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "eq",
+      "captures": 2,
+      "entity_types": [
+        "deviation",
+        "equipment"
+      ],
+      "example": "DEV-003-01 involves equipment EQ-BRX-205. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "equilibration",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute",
+        "process parameter"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) is governed by the conductivity of the equilibration and wash-1 buffer. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "executed",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has disposition invalidated_and_re_executed. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "execution",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has summary Non-representative (deamidated) load in the first DoE execution. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "factors",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has active factors Protein load, elution pH and the elution stop-collect. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "half",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-02 has relative half-width of the 95 % confidence interval 6.21 %. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "hmw",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has value at nominal condition 0.73% HMW. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "improves",
+      "captures": 2,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Centrifugation (rcf) has effect of increasing improves centrate clarity and reduces the solids load on the depth filter. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "involves",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 involves equipment EQ-BRX-205. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "ionic",
+      "captures": 2,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Equil/Wash-1 conductivity governs the ionic environment in which weakly bound impurities are displaced. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "kg",
+      "captures": 2,
+      "entity_types": [
+        "product"
+      ],
+      "example": "A-Mab delivers drug substance mass 54.6 kg. (basis approximate, concentration 75 g/L) [doc_pcmr_001_master_report_ee280d03]"
+    },
+    {
+      "term": "mass",
+      "captures": 2,
+      "entity_types": [
+        "process parameter",
+        "product"
+      ],
+      "example": "Protein load (Anion Exchange Chromatography) sets the impurity mass challenge presented to a fixed volume of resin. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "mau",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 has executed collection threshold 180 mAU. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "neutralized",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has root cause an extended neutralized hold of the cation exchange pool. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "offset",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has offset 6.5 mmHg below the offline reference. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "platform",
+      "captures": 2,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Basal medium concentration is classified because because platform multivariate work. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "points",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has bias on acidic charge variants 0.44 percentage points. (comparator screening centre-point SD of 1.09 points) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "predictive",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has lowest point of the 95% predictive interval 3.33 log₁₀. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "progress",
+      "captures": 2,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-02 has status In progress. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "raises",
+      "captures": 2,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Depth filter load has cost of increasing raises filtrate turbidity and the risk of particulate breakthrough. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "recovery",
+      "captures": 2,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Centrifugation (rcf) is classified because it governs recovery, centrate/ filtrate clarity and filter capacity. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "reduces",
+      "captures": 2,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Centrifugation (rcf) has effect of increasing improves centrate clarity and reduces the solids load on the depth filter. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "resin",
+      "captures": 2,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Load pH is bounded above by the point at which the antibody itself begins to bind the resin. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "rises",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP rises with protein load. [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "root",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has root cause an extended neutralized hold of the cation exchange pool. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "run",
+      "captures": 2,
+      "entity_types": [
+        "deviation",
+        "material lot"
+      ],
+      "example": "DEV-003-01 has disposition The run was retained. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "runs",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 has disposition corrected_by_modelling_and_verification_runs. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "second",
+      "captures": 2,
+      "entity_types": [
+        "deviation",
+        "process parameter"
+      ],
+      "example": "DEV-008-03 has corrective action a second verification of the titration endpoint before release. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "shows",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) shows no significant dependence on the wash conductivity. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "specification",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute",
+        "material lot"
+      ],
+      "example": "Eluate-pool HCP is not a released specification. [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "specifications",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) is not released specifications. [doc_pcp_007_cex_92ce8a39]"
+    },
+    {
+      "term": "threshold",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 has executed collection threshold 180 mAU. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "throughput",
+      "captures": 2,
+      "entity_types": [
+        "process performance measure"
+      ],
+      "example": "Depth-filter throughput governs Filter capacity / sizing and filtrate clarity. [doc_pcp_004_harvest_35fd0c1e]"
+    },
+    {
+      "term": "titration",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-03 has root cause a titration endpoint error at buffer preparation. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "titre",
+      "captures": 2,
+      "entity_types": [
+        "product"
+      ],
+      "example": "A-Mab has nominal titre 4.37 g/L. [doc_pcmr_001_master_report_ee280d03]"
+    },
+    {
+      "term": "volumetric",
+      "captures": 2,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) is governed by the volumetric load. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "width",
+      "captures": 2,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-02 has relative half-width of the 95 % confidence interval 6.21 %. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "work",
+      "captures": 2,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Basal medium concentration is classified because because platform multivariate work. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "043",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has centre-point standard deviation 0.043. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "058",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has lack-of-fit p-value 0.058. (design response surface, step Protein A Chromatography) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "09",
+      "captures": 1,
+      "entity_types": [
+        "material lot"
+      ],
+      "example": "LOT-FED-3120 has expiry 2026-09-30. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "0965",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) has lack-of-fit p-value 0.0965. (design response-surface CCD, step Small-Virus Retentive Filtration (Step 9)) [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "105",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Filtration volume (load) has load limit 105 L/m². [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "106",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Anion Exchange Chromatography) has screening model predicted coefficient of determination -0.106. (design screening full factorial, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "1060",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has response-surface coefficient -1060. (basis coded factors, design response surface, factor End of pool collect, step Protein A Chromatography, term D) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "108",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has offset in coded units 0.108. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "117",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has value at nominal condition 117 ng/mg. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "12",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has screening effect 12.1. (design screening full factorial, step Anion Exchange Chromatography (Step 8), term B (equil/wash-1 conductivity)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "120",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 has specified collection threshold 120 mAU. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "127",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has screening effect -127. (design screening full factorial, step Cation Exchange Chromatography (Step 7), term B (load/wash conductivity)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "14",
+      "captures": 1,
+      "entity_types": [
+        "equipment"
+      ],
+      "example": "EQ-BRX-205 has next calibration due 2026-06-14. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "150",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has observed pool HCP 150 ng/mg. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "157",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has response-surface coefficient 0.157. (design response-surface CCD, step Cation Exchange Chromatography (Step 7), term D (stop-collect)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "158",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has lack-of-fit p-value 0.158. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "172",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has response-surface coefficient 0.172. (design response-surface CCD, step Cation Exchange Chromatography (Step 7), term C (elution pH)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "176",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Small-Virus Retentive Filtration) has centre-point standard deviation 0.176. (design response-surface CCD, step Small-Virus Retentive Filtration (Step 9)) [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "180",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 has executed collection threshold 180 mAU. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "1900",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has response-surface coefficient -1900. (basis coded factors, design response surface, factor Protein load by Elution buffer pH, step Protein A Chromatography, term AB) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "1940",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has response-surface coefficient 1940. (basis coded factors, design response surface, factor Elution buffer pH, step Protein A Chromatography, term B²) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "2103",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-03 was detected during buffer release testing per SOP-2103. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "22",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has screening effect 1.22. (design screening full factorial, step Anion Exchange Chromatography (Step 8), term A (load pH)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "25",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has margin at the worst case corner of the region 0.25 log₁₀. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "2590",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has screening effect -2590. (basis coded range, design screening, factor Protein load by Elution buffer pH, step Protein A Chromatography) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "28",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has response-surface coefficient 0.28. (design response-surface CCD, step Cation Exchange Chromatography (Step 7), term A (protein load)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "29",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has highest point of the 95% predictive interval 29.0 ng/mg. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "30",
+      "captures": 1,
+      "entity_types": [
+        "material lot"
+      ],
+      "example": "LOT-FED-3120 has expiry 2026-09-30. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "3010",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-02 has verification replicates 3 replicates under AMV-3010. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "3012",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 was detected during post-execution pool-fraction reconciliation (AMV-3012). [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "3013",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 was detected during load-material charge-variant verification by icIEF (AMV-3013). [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "319",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening effect 0.319. (design screening full factorial, step Cation Exchange Chromatography (Step 7), term D (stop-collect)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "357",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has centre-point standard deviation 357. (n 4, step Protein A Chromatography) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "36",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has hold duration 36 hours. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "3870",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has response-surface coefficient 3870. (basis coded factors, design response surface, factor Protein load, step Protein A Chromatography, term A) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "394",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has response-surface model predicted coefficient of determination 0.394. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "40",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has assay share of pool-result variance about 40%. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "44",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has bias on acidic charge variants 0.44 percentage points. (comparator screening centre-point SD of 1.09 points) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "445",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Anion Exchange Chromatography) has centre-point standard deviation 0.445. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "45",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has response-surface coefficient -1.45. (design response-surface CCD, step Anion Exchange Chromatography (Step 8), term AB (pH x wash conductivity)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "467",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has screening model predicted coefficient of determination 0.467. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "48",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has centre-point standard deviation 2.48. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "49",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has response-surface coefficient -49.7. (design response-surface CCD, step Cation Exchange Chromatography (Step 7), term B (load/wash conductivity)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "499",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has lack-of-fit p-value 0.499. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "50",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-02 has delivered volume 11.50 % of working volume. (set-point 12 %) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "506",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Small-Virus Retentive Filtration) has response-surface model coefficient of determination 0.506. (design response-surface CCD, step Small-Virus Retentive Filtration (Step 9)) [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "518",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has response-surface coefficient -518. (basis coded factors, design response surface, factor Protein load by End of pool collect, step Protein A Chromatography, term AD) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "52",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has response-surface coefficient 52.5. (design response-surface CCD, step Cation Exchange Chromatography (Step 7), term A (protein load)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "5240",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has response-surface coefficient -5240. (basis coded factors, design response surface, factor Elution buffer pH, step Protein A Chromatography, term B) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "527",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) has response-surface model predicted coefficient of determination 0.527. (design response-surface CCD, step Small-Virus Retentive Filtration (Step 9)) [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "53",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has value at the worst case corner of the region 3.53 log₁₀. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "539",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has response-surface coefficient 0.539. (design response-surface CCD, step Anion Exchange Chromatography (Step 8), term A (load pH)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "55",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) has lack-of-fit F statistic 5.55. (design response-surface CCD, step Small-Virus Retentive Filtration (Step 9)) [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "56",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has screening effect -56.7. (design screening full factorial, step Cation Exchange Chromatography (Step 7), term AB (load x conductivity)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "560",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Culture pH has initial risk priority number 560. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "term": "58",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has centre-point %CV 5.58. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "599",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening effect 0.599. (design screening full factorial, step Cation Exchange Chromatography (Step 7), term A (protein load)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "60",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Anion Exchange Chromatography) has value at the worst case corner of the region 5.60 log₁₀. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "605",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Anion Exchange Chromatography) has screening effect -0.605. (design screening full factorial, step Anion Exchange Chromatography (Step 8), term C (load conductivity)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "61",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) has screening effect -1.61. (design screening full factorial, step Small-Virus Retentive Filtration (Step 9), term A (volumetric load)) [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "619",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has lack-of-fit p-value 0.619. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "621",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Anion Exchange Chromatography) has response-surface model predicted coefficient of determination 0.621. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "644",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Anion Exchange Chromatography) has screening model adjusted coefficient of determination 0.644. (design screening full factorial, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "66",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has response-surface model predicted coefficient of determination 0.66. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "695",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) has screening model adjusted coefficient of determination 0.695. (design screening full factorial, step Small-Virus Retentive Filtration (Step 9)) [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "71",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Anion Exchange Chromatography) has centre-point %CV 6.71. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "714",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Small-Virus Retentive Filtration) has screening model coefficient of determination 0.714. (design screening full factorial, step Small-Virus Retentive Filtration (Step 9)) [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "715",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has screening effect -0.715. (design screening full factorial, step Anion Exchange Chromatography (Step 8), term C (load conductivity)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "72",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has centre-point %CV 4.72. (n 4, step Protein A Chromatography) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "7220",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has response-surface coefficient 7220. (basis coded factors, design response surface, step Protein A Chromatography, term Intercept) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "727",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has response-surface coefficient 727. (basis coded factors, design response surface, factor Elution buffer pH by End of pool collect, step Protein A Chromatography, term BD) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "7270",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has screening effect 7270. (basis coded range, design screening, factor Protein load, step Protein A Chromatography) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "73",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has value at nominal condition 0.73% HMW. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "75",
+      "captures": 1,
+      "entity_types": [
+        "product"
+      ],
+      "example": "A-Mab has drug-substance concentration 75 g/L. [doc_pcmr_001_master_report_ee280d03]"
+    },
+    {
+      "term": "7560",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has centre-point mean 7560. (basis observed, n 4, step Protein A Chromatography) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "769",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) has screening model predicted coefficient of determination 0.769. (design screening full factorial, step Small-Virus Retentive Filtration (Step 9)) [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "77",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has value at nominal condition approximately 0.77% HMW. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "771",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has centre-point mean 0.771. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "787",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has response-surface model adjusted coefficient of determination 0.787. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "823",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has response-surface model predicted coefficient of determination 0.823. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "824",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Anion Exchange Chromatography) has response-surface model adjusted coefficient of determination 0.824. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "827",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has response-surface model predicted coefficient of determination 0.827. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "841",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has screening model predicted coefficient of determination 0.841. (design screening full factorial, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "842",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Anion Exchange Chromatography) has screening model coefficient of determination 0.842. (design screening full factorial, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "848",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) has screening model coefficient of determination 0.848. (design screening full factorial, step Small-Virus Retentive Filtration (Step 9)) [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "857",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has screening model adjusted coefficient of determination 0.857. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "86",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has centre-point %CV 6.86. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "864",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has response-surface model adjusted coefficient of determination 0.864. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "866",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) has response-surface coefficient -0.866. (design response-surface CCD, step Small-Virus Retentive Filtration (Step 9), term A (volumetric load)) [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "87",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Small-Virus Retentive Filtration) has centre-point %CV 2.87. (design response-surface CCD, step Small-Virus Retentive Filtration (Step 9)) [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "88",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has lack-of-fit F statistic 7.88. (design response surface, step Protein A Chromatography) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "881",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has lack-of-fit F statistic 0.881. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "8840",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has screening effect -8840. (basis coded range, design screening, factor Elution buffer pH, step Protein A Chromatography) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "886",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has screening model predicted coefficient of determination 0.886. (design screening, step Protein A Chromatography) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "89",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Protein load (Anion Exchange Chromatography) has largest screening estimate 0.89 ng/mg on pool HCP. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "898",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has response-surface model coefficient of determination 0.898. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "903",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) has response-surface model adjusted coefficient of determination 0.903. (design response-surface CCD, step Small-Virus Retentive Filtration (Step 9)) [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "911",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Anion Exchange Chromatography) has lack-of-fit p-value 0.911. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "915",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Anion Exchange Chromatography) has response-surface model coefficient of determination 0.915. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "923",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has screening model adjusted coefficient of determination 0.923. (design screening full factorial, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "929",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has response-surface model adjusted coefficient of determination 0.929. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "934",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has response-surface model coefficient of determination 0.934. (design response-surface CCD, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "936",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) has screening model coefficient of determination 0.936. (design screening full factorial, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "947",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) has response-surface model coefficient of determination 0.947. (design response-surface CCD, step Small-Virus Retentive Filtration (Step 9)) [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "949",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has response-surface model adjusted coefficient of determination 0.949. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "97",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has screening model coefficient of determination 0.97. (design screening full factorial, step Anion Exchange Chromatography (Step 8)) [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "975",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has response-surface model coefficient of determination 0.975. (design response-surface CCD, step Cation Exchange Chromatography (Step 7)) [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "976",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has response-surface model adjusted coefficient of determination 0.976. (design response surface, step Protein A Chromatography) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "989",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP has response-surface model coefficient of determination 0.989. (design response surface, step Protein A Chromatography) [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "acts",
+      "captures": 1,
+      "entity_types": [
+        "univariate study"
+      ],
+      "example": "Univariate assessment (Initial viable cell concentration) is not carried into the designed experiments because it acts on the culture through the length of the growth phase. [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "affecting",
+      "captures": 1,
+      "entity_types": [
+        "product"
+      ],
+      "example": "A-Mab has parameters affecting only process performance 16. [doc_ra_001_risk_assessment_a063b6e7]"
+    },
+    {
+      "term": "assay",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has assay share of pool-result variance about 40%. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "assessed",
+      "captures": 1,
+      "entity_types": [
+        "univariate study"
+      ],
+      "example": "Univariate assessment (A-Mab concentration) is assessed for effect on the XMuLV log-reduction and aggregate. [doc_pcr_006_viral_inactivation_57b04fdc]"
+    },
+    {
+      "term": "begins",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Load pH is bounded above by the point at which the antibody itself begins to bind the resin. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "bind",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Load pH is bounded above by the point at which the antibody itself begins to bind the resin. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "biologics",
+      "captures": 1,
+      "entity_types": [
+        "company"
+      ],
+      "example": "Novacyte Biologics sponsors A-Mab drug substance. [doc_pcmp_001_master_plan_b21f7b88]"
+    },
+    {
+      "term": "bound",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Equil/Wash-1 conductivity governs the ionic environment in which weakly bound impurities are displaced. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "bounded",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Load pH is bounded above by the point at which the antibody itself begins to bind the resin. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "breakthrough",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Depth filter load has cost of increasing raises filtrate turbidity and the risk of particulate breakthrough. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "burden",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Centrifugation (rcf) has cost of increasing a higher shear/lysis burden. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "calibration",
+      "captures": 1,
+      "entity_types": [
+        "equipment"
+      ],
+      "example": "EQ-BRX-205 has next calibration due 2026-06-14. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "capture",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Load conductivity governs the ionic environment during impurity capture itself. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "carried",
+      "captures": 1,
+      "entity_types": [
+        "univariate study"
+      ],
+      "example": "Univariate assessment (Initial viable cell concentration) is not carried into the designed experiments because it acts on the culture through the length of the growth phase. [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "challenge",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Protein load (Anion Exchange Chromatography) sets the impurity mass challenge presented to a fixed volume of resin. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "combined",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has worst case at a high load combined with a high elution pH. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "company",
+      "captures": 1,
+      "entity_types": [
+        "company"
+      ],
+      "example": "Novacyte Biologics sponsors A-Mab drug substance. [doc_pcmp_001_master_plan_b21f7b88]"
+    },
+    {
+      "term": "comparability",
+      "captures": 1,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-02 has impact Method bias between sites could confound the comparability assessment. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "completely",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Small-Virus Retentive Filtration) is retained essentially completely. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "confidence",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-02 has relative half-width of the 95 % confidence interval 6.21 %. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "confirmed",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Filtration pressure is confirmed by the post-use filter-integrity test. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "confound",
+      "captures": 1,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-02 has impact Method bias between sites could confound the comparability assessment. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "controls",
+      "captures": 1,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-03 has impact Facility fit, segregation and environmental controls must be demonstrated for the process. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "corrected",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 has disposition corrected_by_modelling_and_verification_runs. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "costs",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Number of diavolumes costs longer process time. [doc_pcr_010_ufdf_9c6cbf71]"
+    },
+    {
+      "term": "critical",
+      "captures": 1,
+      "entity_types": [
+        "product"
+      ],
+      "example": "A-Mab has critical process parameters 21. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "deamidated",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has summary Non-representative (deamidated) load in the first DoE execution. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "declines",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Small-Virus Retentive Filtration) declines with increasing volumetric load. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "delivers",
+      "captures": 1,
+      "entity_types": [
+        "product"
+      ],
+      "example": "A-Mab delivers drug substance mass 54.6 kg. (basis approximate, concentration 75 g/L) [doc_pcmr_001_master_report_ee280d03]"
+    },
+    {
+      "term": "delivery",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-02 has under-delivery 4.2 % of the scheduled volume. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "demonstrated",
+      "captures": 1,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-03 has impact Facility fit, segregation and environmental controls must be demonstrated for the process. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "description",
+      "captures": 1,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-03 has description The Grafton commercial drug-substance facility and its utilities require qualification for A-Mab manufacture. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "designed",
+      "captures": 1,
+      "entity_types": [
+        "univariate study"
+      ],
+      "example": "Univariate assessment (Initial viable cell concentration) is not carried into the designed experiments because it acts on the culture through the length of the growth phase. [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "determines",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP determines the impurity load presented to the cation- and anion-exchange steps. [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "diafiltration",
+      "captures": 1,
+      "entity_types": [
+        "univariate study"
+      ],
+      "example": "Univariate ranging (Ultrafiltration / Diafiltration) evaluates 3 parameters. [doc_pcr_010_ufdf_9c6cbf71]"
+    },
+    {
+      "term": "differences",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 does not resolve differences in pool HCP smaller than that half-width. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "displaced",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Equil/Wash-1 conductivity governs the ionic environment in which weakly bound impurities are displaced. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "due",
+      "captures": 1,
+      "entity_types": [
+        "equipment"
+      ],
+      "example": "EQ-BRX-205 has next calibration due 2026-06-14. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "either",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Small-Virus Retentive Filtration) shows no significant dependence on either parameter. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "enveloped",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Inactivation pH is classified because pH is the dominant factor for the enveloped-virus log-reduction. [doc_pcr_006_viral_inactivation_57b04fdc]"
+    },
+    {
+      "term": "environmental",
+      "captures": 1,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-03 has impact Facility fit, segregation and environmental controls must be demonstrated for the process. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "error",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-03 has root cause a titration endpoint error at buffer preparation. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "essentially",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Small-Virus Retentive Filtration) is retained essentially completely. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "estimate",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Protein load (Anion Exchange Chromatography) has largest screening estimate 0.89 ng/mg on pool HCP. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "evaluates",
+      "captures": 1,
+      "entity_types": [
+        "univariate study"
+      ],
+      "example": "Univariate ranging (Ultrafiltration / Diafiltration) evaluates 3 parameters. [doc_pcr_010_ufdf_9c6cbf71]"
+    },
+    {
+      "term": "even",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Protein load (Anion Exchange Chromatography) is classified because Protein load is a WC-CPP even though. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "experiments",
+      "captures": 1,
+      "entity_types": [
+        "univariate study"
+      ],
+      "example": "Univariate assessment (Initial viable cell concentration) is not carried into the designed experiments because it acts on the culture through the length of the growth phase. [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "expiry",
+      "captures": 1,
+      "entity_types": [
+        "material lot"
+      ],
+      "example": "LOT-FED-3120 has expiry 2026-09-30. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "extended",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has root cause an extended neutralized hold of the cation exchange pool. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "first",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has summary Non-representative (deamidated) load in the first DoE execution. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "fixed",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Protein load (Anion Exchange Chromatography) sets the impurity mass challenge presented to a fixed volume of resin. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "flux",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Transmembrane pressure raises the permeate flux. [doc_pcr_010_ufdf_9c6cbf71]"
+    },
+    {
+      "term": "formulation",
+      "captures": 1,
+      "entity_types": [
+        "process performance measure"
+      ],
+      "example": "Buffer-exchange completeness governs Exchange into the final formulation buffer. [doc_pcp_010_ufdf_a1d7c8cd]"
+    },
+    {
+      "term": "fraction",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 was detected during post-execution pool-fraction reconciliation (AMV-3012). [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "further",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) is further polished by the anion-exchange step. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "galactosylation",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has bias on galactosylation 0.31 points. (comparator centre-point SD of 0.48 points) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "grafton",
+      "captures": 1,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-03 has description The Grafton commercial drug-substance facility and its utilities require qualification for A-Mab manufacture. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "growth",
+      "captures": 1,
+      "entity_types": [
+        "univariate study"
+      ],
+      "example": "Univariate assessment (Initial viable cell concentration) is not carried into the designed experiments because it acts on the culture through the length of the growth phase. [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "held",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Filtration volume (load) is held below the load limit. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "higher",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Centrifugation (rcf) has cost of increasing a higher shear/lysis burden. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "highest",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has highest point of the 95% predictive interval 29.0 ng/mg. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "hours",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has hold duration 36 hours. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "humanized",
+      "captures": 1,
+      "entity_types": [
+        "product"
+      ],
+      "example": "A-Mab is a humanized IgG1 monoclonal antibody. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "icief",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 was detected during load-material charge-variant verification by icIEF (AMV-3013). [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "igg1",
+      "captures": 1,
+      "entity_types": [
+        "product"
+      ],
+      "example": "A-Mab is a humanized IgG1 monoclonal antibody. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "impurities",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Equil/Wash-1 conductivity governs the ionic environment in which weakly bound impurities are displaced. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "integrity",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Filtration pressure is confirmed by the post-use filter-integrity test. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "invalidated",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has disposition invalidated_and_re_executed. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "length",
+      "captures": 1,
+      "entity_types": [
+        "univariate study"
+      ],
+      "example": "Univariate assessment (Initial viable cell concentration) is not carried into the designed experiments because it acts on the culture through the length of the growth phase. [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "longer",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Number of diavolumes costs longer process time. [doc_pcr_010_ufdf_9c6cbf71]"
+    },
+    {
+      "term": "lowered",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP rises as the elution pH is lowered. [doc_pcr_005_protein_a_506797e8]"
+    },
+    {
+      "term": "lowest",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has lowest point of the 95% predictive interval 3.33 log₁₀. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "lysis",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Centrifugation (rcf) has cost of increasing a higher shear/lysis burden. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "manufacture",
+      "captures": 1,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-03 has description The Grafton commercial drug-substance facility and its utilities require qualification for A-Mab manufacture. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "margin",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "MVM log reduction factor (Anion Exchange Chromatography) has margin at the worst case corner of the region 0.25 log₁₀. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "materials",
+      "captures": 1,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-04 has area Materials. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "measured",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Post-clarification turbidity has measured value 5 NTU. (basis observed, condition nominal) [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "meet",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) must meet its limit at its own outlet. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "met",
+      "captures": 1,
+      "entity_types": [
+        "material lot"
+      ],
+      "example": "LOT-FED-3120 met its release specification the lot itself met its release specification. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "mmhg",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has offset 6.5 mmHg below the offline reference. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "modelled",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Small-Virus Retentive Filtration) is characterized as robust rather than modelled. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "modelling",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 has disposition corrected_by_modelling_and_verification_runs. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "monoclonal",
+      "captures": 1,
+      "entity_types": [
+        "product"
+      ],
+      "example": "A-Mab is a humanized IgG1 monoclonal antibody. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "next",
+      "captures": 1,
+      "entity_types": [
+        "equipment"
+      ],
+      "example": "EQ-BRX-205 has next calibration due 2026-06-14. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "non",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has summary Non-representative (deamidated) load in the first DoE execution. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "novacyte",
+      "captures": 1,
+      "entity_types": [
+        "company"
+      ],
+      "example": "Novacyte Biologics sponsors A-Mab drug substance. [doc_pcmp_001_master_plan_b21f7b88]"
+    },
+    {
+      "term": "ntu",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Post-clarification turbidity has measured value 5 NTU. (basis observed, condition nominal) [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "offline",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has offset 6.5 mmHg below the offline reference. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "outlet",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) must meet its limit at its own outlet. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "own",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) must meet its limit at its own outlet. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "particulate",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Depth filter load has cost of increasing raises filtrate turbidity and the risk of particulate breakthrough. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "percentage",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has bias on acidic charge variants 0.44 percentage points. (comparator screening centre-point SD of 1.09 points) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "permeate",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Transmembrane pressure raises the permeate flux. [doc_pcr_010_ufdf_9c6cbf71]"
+    },
+    {
+      "term": "phase",
+      "captures": 1,
+      "entity_types": [
+        "univariate study"
+      ],
+      "example": "Univariate assessment (Initial viable cell concentration) is not carried into the designed experiments because it acts on the culture through the length of the growth phase. [doc_pcp_003_bioreactor_78f59cca]"
+    },
+    {
+      "term": "polished",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Eluate-pool HCP (Cation Exchange Chromatography) is further polished by the anion-exchange step. [doc_pcr_007_cex_79aefda9]"
+    },
+    {
+      "term": "preparation",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-03 has root cause a titration endpoint error at buffer preparation. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "prior",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Dissolved oxygen is classified because because prior platform work. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "produced",
+      "captures": 1,
+      "entity_types": [
+        "product"
+      ],
+      "example": "A-Mab is produced by fed-batch cell culture. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "qualification",
+      "captures": 1,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-03 has description The Grafton commercial drug-substance facility and its utilities require qualification for A-Mab manufacture. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "ranging",
+      "captures": 1,
+      "entity_types": [
+        "univariate study"
+      ],
+      "example": "Univariate ranging (Ultrafiltration / Diafiltration) evaluates 3 parameters. [doc_pcr_010_ufdf_9c6cbf71]"
+    },
+    {
+      "term": "rather",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Small-Virus Retentive Filtration) is characterized as robust rather than modelled. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "re",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has disposition invalidated_and_re_executed. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "reconciliation",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 was detected during post-execution pool-fraction reconciliation (AMV-3012). [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "reference",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has offset 6.5 mmHg below the offline reference. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "relative",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-02 has relative half-width of the 95 % confidence interval 6.21 %. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "remains",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-02 has disposition the batch remains a valid centre point and it was retained. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "replicates",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-02 has verification replicates 3 replicates under AMV-3010. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "requalified",
+      "captures": 1,
+      "entity_types": [
+        "material lot"
+      ],
+      "example": "LOT-CEX-8851 is a requalified, representative load. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "require",
+      "captures": 1,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-03 has description The Grafton commercial drug-substance facility and its utilities require qualification for A-Mab manufacture. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "required",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Depth filter load has effect of increasing reduces the required filter area. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "resolve",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 does not resolve differences in pool HCP smaller than that half-width. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "robust",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "XMuLV log reduction factor (Small-Virus Retentive Filtration) is characterized as robust rather than modelled. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "scheduled",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-02 has under-delivery 4.2 % of the scheduled volume. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "segregation",
+      "captures": 1,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-03 has impact Facility fit, segregation and environmental controls must be demonstrated for the process. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "sets",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Protein load (Anion Exchange Chromatography) sets the impurity mass challenge presented to a fixed volume of resin. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "share",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has assay share of pool-result variance about 40%. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "shear",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Centrifugation (rcf) has cost of increasing a higher shear/lysis burden. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "showed",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Osmolality is classified because since it showed a significant effect. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "sites",
+      "captures": 1,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-02 has impact Method bias between sites could confound the comparability assessment. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "sizing",
+      "captures": 1,
+      "entity_types": [
+        "process performance measure"
+      ],
+      "example": "Depth-filter throughput governs Filter capacity / sizing and filtrate clarity. [doc_pcp_004_harvest_35fd0c1e]"
+    },
+    {
+      "term": "smaller",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 does not resolve differences in pool HCP smaller than that half-width. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "solids",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Centrifugation (rcf) has effect of increasing improves centrate clarity and reduces the solids load on the depth filter. [doc_pcr_004_harvest_4059a33a]"
+    },
+    {
+      "term": "sop",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-03 was detected during buffer release testing per SOP-2103. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "specified",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 has specified collection threshold 120 mAU. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "sponsors",
+      "captures": 1,
+      "entity_types": [
+        "company"
+      ],
+      "example": "Novacyte Biologics sponsors A-Mab drug substance. [doc_pcmp_001_master_plan_b21f7b88]"
+    },
+    {
+      "term": "summary",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-01 has summary Non-representative (deamidated) load in the first DoE execution. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "test",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Filtration pressure is confirmed by the post-use filter-integrity test. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "testing",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-03 was detected during buffer release testing per SOP-2103. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "though",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Protein load (Anion Exchange Chromatography) is classified because Protein load is a WC-CPP even though. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "total",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-008-02 has verification runs 3 in total. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "ultrafiltration",
+      "captures": 1,
+      "entity_types": [
+        "univariate study"
+      ],
+      "example": "Univariate ranging (Ultrafiltration / Diafiltration) evaluates 3 parameters. [doc_pcr_010_ufdf_9c6cbf71]"
+    },
+    {
+      "term": "units",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has offset in coded units 0.108. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "use",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Filtration pressure is confirmed by the post-use filter-integrity test. [doc_pcr_009_virus_filtration_ca3b5d67]"
+    },
+    {
+      "term": "used",
+      "captures": 1,
+      "entity_types": [
+        "material lot"
+      ],
+      "example": "LOT-BUF-8815 was used on one screening run. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "utilities",
+      "captures": 1,
+      "entity_types": [
+        "transfer gap"
+      ],
+      "example": "GAP-03 has description The Grafton commercial drug-substance facility and its utilities require qualification for A-Mab manufacture. [doc_ptp_001_transfer_b7874de5]"
+    },
+    {
+      "term": "valid",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-02 has disposition the batch remains a valid centre point and it was retained. [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "variance",
+      "captures": 1,
+      "entity_types": [
+        "in-process attribute"
+      ],
+      "example": "Pool HCP (Anion Exchange Chromatography) has assay share of pool-result variance about 40%. [doc_pcr_008_aex_9fbdd08e]"
+    },
+    {
+      "term": "variants",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-01 has bias on acidic charge variants 0.44 percentage points. (comparator screening centre-point SD of 1.09 points) [doc_pcr_003_bioreactor_abb91265]"
+    },
+    {
+      "term": "weakly",
+      "captures": 1,
+      "entity_types": [
+        "process parameter"
+      ],
+      "example": "Equil/Wash-1 conductivity governs the ionic environment in which weakly bound impurities are displaced. [doc_pcp_008_aex_25ebdb86]"
+    },
+    {
+      "term": "working",
+      "captures": 1,
+      "entity_types": [
+        "deviation"
+      ],
+      "example": "DEV-003-02 has delivered volume 11.50 % of working volume. (set-point 12 %) [doc_pcr_003_bioreactor_abb91265]"
+    }
+  ],
+  "suppressed": [
+    {
+      "term": "process",
+      "occurrences": 416
+    },
+    {
+      "term": "has",
+      "occurrences": 390
+    },
+    {
+      "term": "parameter",
+      "occurrences": 255
+    },
+    {
+      "term": "in",
+      "occurrences": 179
+    },
+    {
+      "term": "attribute",
+      "occurrences": 154
+    },
+    {
+      "term": "of",
+      "occurrences": 93
+    },
+    {
+      "term": "study",
+      "occurrences": 76
+    },
+    {
+      "term": "is",
+      "occurrences": 63
+    },
+    {
+      "term": "the",
+      "occurrences": 55
+    },
+    {
+      "term": "and",
+      "occurrences": 18
+    },
+    {
+      "term": "value",
+      "occurrences": 18
+    },
+    {
+      "term": "at",
+      "occurrences": 17
+    },
+    {
+      "term": "on",
+      "occurrences": 13
+    },
+    {
+      "term": "it",
+      "occurrences": 12
+    },
+    {
+      "term": "product",
+      "occurrences": 11
+    },
+    {
+      "term": "by",
+      "occurrences": 10
+    },
+    {
+      "term": "was",
+      "occurrences": 9
+    },
+    {
+      "term": "not",
+      "occurrences": 6
+    },
+    {
+      "term": "as",
+      "occurrences": 5
+    },
+    {
+      "term": "no",
+      "occurrences": 5
+    },
+    {
+      "term": "during",
+      "occurrences": 4
+    },
+    {
+      "term": "for",
+      "occurrences": 4
+    },
+    {
+      "term": "parameters",
+      "occurrences": 4
+    },
+    {
+      "term": "to",
+      "occurrences": 4
+    },
+    {
+      "term": "each",
+      "occurrences": 3
+    },
+    {
+      "term": "its",
+      "occurrences": 3
+    },
+    {
+      "term": "or",
+      "occurrences": 3
+    },
+    {
+      "term": "with",
+      "occurrences": 3
+    },
+    {
+      "term": "below",
+      "occurrences": 2
+    },
+    {
+      "term": "into",
+      "occurrences": 2
+    },
+    {
+      "term": "must",
+      "occurrences": 2
+    },
+    {
+      "term": "than",
+      "occurrences": 2
+    },
+    {
+      "term": "under",
+      "occurrences": 2
+    },
+    {
+      "term": "which",
+      "occurrences": 2
+    },
+    {
+      "term": "about",
+      "occurrences": 1
+    },
+    {
+      "term": "above",
+      "occurrences": 1
+    },
+    {
+      "term": "an",
+      "occurrences": 1
+    },
+    {
+      "term": "are",
+      "occurrences": 1
+    },
+    {
+      "term": "be",
+      "occurrences": 1
+    },
+    {
+      "term": "before",
+      "occurrences": 1
+    },
+    {
+      "term": "between",
+      "occurrences": 1
+    },
+    {
+      "term": "could",
+      "occurrences": 1
+    },
+    {
+      "term": "does",
+      "occurrences": 1
+    },
+    {
+      "term": "method",
+      "occurrences": 1
+    },
+    {
+      "term": "one",
+      "occurrences": 1
+    },
+    {
+      "term": "only",
+      "occurrences": 1
+    },
+    {
+      "term": "per",
+      "occurrences": 1
+    },
+    {
+      "term": "result",
+      "occurrences": 1
+    },
+    {
+      "term": "step",
+      "occurrences": 1
+    },
+    {
+      "term": "steps",
+      "occurrences": 1
+    },
+    {
+      "term": "that",
+      "occurrences": 1
+    },
+    {
+      "term": "through",
+      "occurrences": 1
+    },
+    {
+      "term": "within",
+      "occurrences": 1
+    }
+  ]
+}

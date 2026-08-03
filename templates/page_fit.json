@@ -1,0 +1,2762 @@
+{
+  "wiki": "/home/moritz/Nextcloud/Datasets/nlp_reports/run_full_corpus/exports/wiki/wiki.json",
+  "pages": 175,
+  "documents": 20,
+  "facts": 1559,
+  "claim_chars": 78302,
+  "sections_covered": 218,
+  "sections_present": 593,
+  "parses_missing": 0,
+  "kinds": [
+    {
+      "kind": "process parameter",
+      "pages": 37,
+      "facts": 516,
+      "claim_chars": 19086,
+      "min_facts": 11,
+      "median_facts": 14,
+      "max_facts": 19,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 11,
+          "pages": 4
+        },
+        {
+          "facts": 12,
+          "pages": 4
+        },
+        {
+          "facts": 13,
+          "pages": 5
+        },
+        {
+          "facts": 14,
+          "pages": 10
+        },
+        {
+          "facts": 15,
+          "pages": 8
+        },
+        {
+          "facts": 16,
+          "pages": 5
+        },
+        {
+          "facts": 19,
+          "pages": 1
+        }
+      ],
+      "thinnest": [
+        "Basal medium concentration",
+        "Dissolved oxygen",
+        "Initial viable cell conc.",
+        "Nutrient feed-1 volume",
+        "A-Mab concentration"
+      ]
+    },
+    {
+      "kind": "source document",
+      "pages": 20,
+      "facts": 151,
+      "claim_chars": 7309,
+      "min_facts": 4,
+      "median_facts": 7.0,
+      "max_facts": 18,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 4,
+          "pages": 2
+        },
+        {
+          "facts": 5,
+          "pages": 3
+        },
+        {
+          "facts": 6,
+          "pages": 2
+        },
+        {
+          "facts": 7,
+          "pages": 4
+        },
+        {
+          "facts": 8,
+          "pages": 5
+        },
+        {
+          "facts": 9,
+          "pages": 2
+        },
+        {
+          "facts": 12,
+          "pages": 1
+        },
+        {
+          "facts": 18,
+          "pages": 1
+        }
+      ],
+      "thinnest": [
+        "PCMR-001",
+        "PCR-003",
+        "PCP-009",
+        "PCP-010",
+        "PTP-001"
+      ]
+    },
+    {
+      "kind": "standard operating procedure",
+      "pages": 20,
+      "facts": 39,
+      "claim_chars": 3371,
+      "min_facts": 1,
+      "median_facts": 2.0,
+      "max_facts": 2,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 1,
+          "pages": 1
+        },
+        {
+          "facts": 2,
+          "pages": 19
+        }
+      ],
+      "thinnest": [
+        "SOP-2013",
+        "SOP-1001",
+        "SOP-1002",
+        "SOP-2003",
+        "SOP-2004"
+      ]
+    },
+    {
+      "kind": "designed experiment",
+      "pages": 12,
+      "facts": 73,
+      "claim_chars": 4482,
+      "min_facts": 5,
+      "median_facts": 5.0,
+      "max_facts": 10,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 5,
+          "pages": 8
+        },
+        {
+          "facts": 6,
+          "pages": 1
+        },
+        {
+          "facts": 8,
+          "pages": 1
+        },
+        {
+          "facts": 9,
+          "pages": 1
+        },
+        {
+          "facts": 10,
+          "pages": 1
+        }
+      ],
+      "thinnest": [
+        "Response-surface design (Cation Exchange Chromatography)",
+        "Response-surface design (Low-pH Viral Inactivation)",
+        "Response-surface design (Protein A Chromatography)",
+        "Response-surface design (Small-Virus Retentive Filtration)",
+        "Screening design (Cation Exchange Chromatography)"
+      ]
+    },
+    {
+      "kind": "analytical method",
+      "pages": 10,
+      "facts": 35,
+      "claim_chars": 2020,
+      "min_facts": 2,
+      "median_facts": 3.5,
+      "max_facts": 5,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 2,
+          "pages": 4
+        },
+        {
+          "facts": 3,
+          "pages": 1
+        },
+        {
+          "facts": 4,
+          "pages": 1
+        },
+        {
+          "facts": 5,
+          "pages": 4
+        }
+      ],
+      "thinnest": [
+        "AMV-3010",
+        "AMV-3013",
+        "AMV-3018",
+        "AMV-3019",
+        "AMV-3011"
+      ]
+    },
+    {
+      "kind": "quality attribute",
+      "pages": 10,
+      "facts": 195,
+      "claim_chars": 8606,
+      "min_facts": 11,
+      "median_facts": 17.0,
+      "max_facts": 33,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 11,
+          "pages": 2
+        },
+        {
+          "facts": 16,
+          "pages": 3
+        },
+        {
+          "facts": 18,
+          "pages": 1
+        },
+        {
+          "facts": 20,
+          "pages": 1
+        },
+        {
+          "facts": 22,
+          "pages": 1
+        },
+        {
+          "facts": 32,
+          "pages": 1
+        },
+        {
+          "facts": 33,
+          "pages": 1
+        }
+      ],
+      "thinnest": [
+        "Host Cell Protein (HCP)",
+        "Residual DNA",
+        "Afucosylation",
+        "High Mannose",
+        "Viral clearance — MVM (parvovirus)"
+      ]
+    },
+    {
+      "kind": "in-process attribute",
+      "pages": 8,
+      "facts": 162,
+      "claim_chars": 8010,
+      "min_facts": 9,
+      "median_facts": 20.0,
+      "max_facts": 30,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 9,
+          "pages": 1
+        },
+        {
+          "facts": 13,
+          "pages": 1
+        },
+        {
+          "facts": 19,
+          "pages": 2
+        },
+        {
+          "facts": 21,
+          "pages": 1
+        },
+        {
+          "facts": 24,
+          "pages": 1
+        },
+        {
+          "facts": 27,
+          "pages": 1
+        },
+        {
+          "facts": 30,
+          "pages": 1
+        }
+      ],
+      "thinnest": [
+        "XMuLV log reduction factor (Small-Virus Retentive Filtration)",
+        "XMuLV log reduction factor (Anion Exchange Chromatography)",
+        "Eluate-pool HCP (Cation Exchange Chromatography)",
+        "MVM log reduction factor (Small-Virus Retentive Filtration)",
+        "MVM log reduction factor (Anion Exchange Chromatography)"
+      ]
+    },
+    {
+      "kind": "process performance measure",
+      "pages": 8,
+      "facts": 71,
+      "claim_chars": 3601,
+      "min_facts": 3,
+      "median_facts": 7.0,
+      "max_facts": 24,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 3,
+          "pages": 1
+        },
+        {
+          "facts": 4,
+          "pages": 2
+        },
+        {
+          "facts": 6,
+          "pages": 1
+        },
+        {
+          "facts": 8,
+          "pages": 1
+        },
+        {
+          "facts": 9,
+          "pages": 1
+        },
+        {
+          "facts": 13,
+          "pages": 1
+        },
+        {
+          "facts": 24,
+          "pages": 1
+        }
+      ],
+      "thinnest": [
+        "Buffer-exchange completeness",
+        "Depth-filter throughput",
+        "Step yield (Ultrafiltration / Diafiltration)",
+        "Clarification step yield",
+        "Step yield (Small-Virus Retentive Filtration)"
+      ]
+    },
+    {
+      "kind": "scale-down model",
+      "pages": 8,
+      "facts": 39,
+      "claim_chars": 3091,
+      "min_facts": 4,
+      "median_facts": 5.0,
+      "max_facts": 6,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 4,
+          "pages": 3
+        },
+        {
+          "facts": 5,
+          "pages": 3
+        },
+        {
+          "facts": 6,
+          "pages": 2
+        }
+      ],
+      "thinnest": [
+        "Bench-scale UF/DF model",
+        "Scale-down cation-exchange column",
+        "Small-scale spiking model",
+        "Scale-down anion-exchange column",
+        "Scale-down virus-filtration model"
+      ]
+    },
+    {
+      "kind": "unit operation",
+      "pages": 8,
+      "facts": 121,
+      "claim_chars": 7169,
+      "min_facts": 11,
+      "median_facts": 14.5,
+      "max_facts": 21,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 11,
+          "pages": 2
+        },
+        {
+          "facts": 13,
+          "pages": 1
+        },
+        {
+          "facts": 14,
+          "pages": 1
+        },
+        {
+          "facts": 15,
+          "pages": 1
+        },
+        {
+          "facts": 18,
+          "pages": 2
+        },
+        {
+          "facts": 21,
+          "pages": 1
+        }
+      ],
+      "thinnest": [
+        "Cation Exchange Chromatography",
+        "Low-pH Viral Inactivation",
+        "Small-Virus Retentive Filtration",
+        "Ultrafiltration / Diafiltration",
+        "Protein A Chromatography"
+      ]
+    },
+    {
+      "kind": "design space",
+      "pages": 6,
+      "facts": 38,
+      "claim_chars": 2633,
+      "min_facts": 5,
+      "median_facts": 6.0,
+      "max_facts": 9,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 5,
+          "pages": 2
+        },
+        {
+          "facts": 6,
+          "pages": 2
+        },
+        {
+          "facts": 7,
+          "pages": 1
+        },
+        {
+          "facts": 9,
+          "pages": 1
+        }
+      ],
+      "thinnest": [
+        "Design space (Low-pH Viral Inactivation)",
+        "Operating region (Cation Exchange Chromatography)",
+        "Operating region (Protein A Chromatography)",
+        "Operating region (Small-Virus Retentive Filtration)",
+        "Operating region (Anion Exchange Chromatography)"
+      ]
+    },
+    {
+      "kind": "transfer gap",
+      "pages": 6,
+      "facts": 24,
+      "claim_chars": 2285,
+      "min_facts": 4,
+      "median_facts": 4.0,
+      "max_facts": 4,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 4,
+          "pages": 6
+        }
+      ],
+      "thinnest": [
+        "GAP-01",
+        "GAP-02",
+        "GAP-03",
+        "GAP-04",
+        "GAP-05"
+      ]
+    },
+    {
+      "kind": "deviation",
+      "pages": 5,
+      "facts": 36,
+      "claim_chars": 2309,
+      "min_facts": 6,
+      "median_facts": 7,
+      "max_facts": 9,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 6,
+          "pages": 2
+        },
+        {
+          "facts": 7,
+          "pages": 1
+        },
+        {
+          "facts": 8,
+          "pages": 1
+        },
+        {
+          "facts": 9,
+          "pages": 1
+        }
+      ],
+      "thinnest": [
+        "DEV-003-01",
+        "DEV-003-02",
+        "DEV-008-03",
+        "DEV-008-01",
+        "DEV-008-02"
+      ]
+    },
+    {
+      "kind": "univariate study",
+      "pages": 5,
+      "facts": 13,
+      "claim_chars": 1369,
+      "min_facts": 2,
+      "median_facts": 3,
+      "max_facts": 3,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 2,
+          "pages": 2
+        },
+        {
+          "facts": 3,
+          "pages": 3
+        }
+      ],
+      "thinnest": [
+        "Univariate assessment (Elution flow rate)",
+        "Univariate assessment (Initial viable cell concentration)",
+        "Univariate assessment (A-Mab concentration)",
+        "Univariate assessment (Operating flow rate)",
+        "Univariate ranging (Ultrafiltration / Diafiltration)"
+      ]
+    },
+    {
+      "kind": "material lot",
+      "pages": 4,
+      "facts": 8,
+      "claim_chars": 567,
+      "min_facts": 2,
+      "median_facts": 2.0,
+      "max_facts": 2,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 2,
+          "pages": 4
+        }
+      ],
+      "thinnest": [
+        "LOT-BUF-8815",
+        "LOT-CEX-8842",
+        "LOT-CEX-8851",
+        "LOT-FED-3120"
+      ]
+    },
+    {
+      "kind": "planned analysis",
+      "pages": 3,
+      "facts": 12,
+      "claim_chars": 1013,
+      "min_facts": 3,
+      "median_facts": 3,
+      "max_facts": 6,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 3,
+          "pages": 2
+        },
+        {
+          "facts": 6,
+          "pages": 1
+        }
+      ],
+      "thinnest": [
+        "PPQ and batch strategy",
+        "Site-equivalency analysis",
+        "Proven acceptable range analysis (Anion Exchange Chromatography)"
+      ]
+    },
+    {
+      "kind": "manufacturing site",
+      "pages": 2,
+      "facts": 6,
+      "claim_chars": 428,
+      "min_facts": 3,
+      "median_facts": 3.0,
+      "max_facts": 3,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 3,
+          "pages": 2
+        }
+      ],
+      "thinnest": [
+        "Novacyte Biologics — Cambridge, MA (Development)",
+        "Novacyte Biologics — Grafton, WI (Commercial DS)"
+      ]
+    },
+    {
+      "kind": "company",
+      "pages": 1,
+      "facts": 1,
+      "claim_chars": 93,
+      "min_facts": 1,
+      "median_facts": 1,
+      "max_facts": 1,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 1,
+          "pages": 1
+        }
+      ],
+      "thinnest": [
+        "Novacyte Biologics"
+      ]
+    },
+    {
+      "kind": "equipment",
+      "pages": 1,
+      "facts": 1,
+      "claim_chars": 117,
+      "min_facts": 1,
+      "median_facts": 1,
+      "max_facts": 1,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 1,
+          "pages": 1
+        }
+      ],
+      "thinnest": [
+        "EQ-BRX-205"
+      ]
+    },
+    {
+      "kind": "product",
+      "pages": 1,
+      "facts": 18,
+      "claim_chars": 743,
+      "min_facts": 18,
+      "median_facts": 18,
+      "max_facts": 18,
+      "silent": 0,
+      "histogram": [
+        {
+          "facts": 18,
+          "pages": 1
+        }
+      ],
+      "thinnest": [
+        "A-Mab"
+      ]
+    }
+  ],
+  "page_depths": [
+    {
+      "entity_id": "company:novacyte-biologics",
+      "name": "Novacyte Biologics",
+      "kind": "company",
+      "facts": 1,
+      "claim_chars": 93,
+      "documents": 1
+    },
+    {
+      "entity_id": "equipment:eq-brx-205",
+      "name": "EQ-BRX-205",
+      "kind": "equipment",
+      "facts": 1,
+      "claim_chars": 117,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-2013",
+      "name": "SOP-2013",
+      "kind": "standard operating procedure",
+      "facts": 1,
+      "claim_chars": 149,
+      "documents": 1
+    },
+    {
+      "entity_id": "analytical-method:amv-3010",
+      "name": "AMV-3010",
+      "kind": "analytical method",
+      "facts": 2,
+      "claim_chars": 165,
+      "documents": 1
+    },
+    {
+      "entity_id": "analytical-method:amv-3013",
+      "name": "AMV-3013",
+      "kind": "analytical method",
+      "facts": 2,
+      "claim_chars": 151,
+      "documents": 1
+    },
+    {
+      "entity_id": "analytical-method:amv-3018",
+      "name": "AMV-3018",
+      "kind": "analytical method",
+      "facts": 2,
+      "claim_chars": 175,
+      "documents": 1
+    },
+    {
+      "entity_id": "analytical-method:amv-3019",
+      "name": "AMV-3019",
+      "kind": "analytical method",
+      "facts": 2,
+      "claim_chars": 168,
+      "documents": 1
+    },
+    {
+      "entity_id": "material-lot:lot-buf-8815",
+      "name": "LOT-BUF-8815",
+      "kind": "material lot",
+      "facts": 2,
+      "claim_chars": 107,
+      "documents": 1
+    },
+    {
+      "entity_id": "material-lot:lot-cex-8842",
+      "name": "LOT-CEX-8842",
+      "kind": "material lot",
+      "facts": 2,
+      "claim_chars": 162,
+      "documents": 1
+    },
+    {
+      "entity_id": "material-lot:lot-cex-8851",
+      "name": "LOT-CEX-8851",
+      "kind": "material lot",
+      "facts": 2,
+      "claim_chars": 142,
+      "documents": 1
+    },
+    {
+      "entity_id": "material-lot:lot-fed-3120",
+      "name": "LOT-FED-3120",
+      "kind": "material lot",
+      "facts": 2,
+      "claim_chars": 156,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-1001",
+      "name": "SOP-1001",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 140,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-1002",
+      "name": "SOP-1002",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 186,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-2003",
+      "name": "SOP-2003",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 172,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-2004",
+      "name": "SOP-2004",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 150,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-2005",
+      "name": "SOP-2005",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 166,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-2006",
+      "name": "SOP-2006",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 162,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-2007",
+      "name": "SOP-2007",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 180,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-2008",
+      "name": "SOP-2008",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 186,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-2009",
+      "name": "SOP-2009",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 166,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-2010",
+      "name": "SOP-2010",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 196,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-2011",
+      "name": "SOP-2011",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 194,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-2012",
+      "name": "SOP-2012",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 237,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-2103",
+      "name": "SOP-2103",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 171,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-3010",
+      "name": "SOP-3010",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 160,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-3011",
+      "name": "SOP-3011",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 138,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-3012",
+      "name": "SOP-3012",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 150,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-3013",
+      "name": "SOP-3013",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 136,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-3014",
+      "name": "SOP-3014",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 132,
+      "documents": 1
+    },
+    {
+      "entity_id": "standard-operating-procedure:sop-4001",
+      "name": "SOP-4001",
+      "kind": "standard operating procedure",
+      "facts": 2,
+      "claim_chars": 200,
+      "documents": 1
+    },
+    {
+      "entity_id": "univariate-study:univariate-assessment-elution-flow-rate",
+      "name": "Univariate assessment (Elution flow rate)",
+      "kind": "univariate study",
+      "facts": 2,
+      "claim_chars": 254,
+      "documents": 1
+    },
+    {
+      "entity_id": "univariate-study:univariate-assessment-initial-viable-cell-concentration",
+      "name": "Univariate assessment (Initial viable cell concentration)",
+      "kind": "univariate study",
+      "facts": 2,
+      "claim_chars": 256,
+      "documents": 1
+    },
+    {
+      "entity_id": "analytical-method:amv-3011",
+      "name": "AMV-3011",
+      "kind": "analytical method",
+      "facts": 3,
+      "claim_chars": 207,
+      "documents": 2
+    },
+    {
+      "entity_id": "manufacturing-site:novacyte-biologics-cambridge-ma-development",
+      "name": "Novacyte Biologics — Cambridge, MA (Development)",
+      "kind": "manufacturing site",
+      "facts": 3,
+      "claim_chars": 219,
+      "documents": 2
+    },
+    {
+      "entity_id": "manufacturing-site:novacyte-biologics-grafton-wi-commercial-ds",
+      "name": "Novacyte Biologics — Grafton, WI (Commercial DS)",
+      "kind": "manufacturing site",
+      "facts": 3,
+      "claim_chars": 209,
+      "documents": 2
+    },
+    {
+      "entity_id": "planned-analysis:ppq-and-batch-strategy",
+      "name": "PPQ and batch strategy",
+      "kind": "planned analysis",
+      "facts": 3,
+      "claim_chars": 297,
+      "documents": 1
+    },
+    {
+      "entity_id": "planned-analysis:site-equivalency-analysis",
+      "name": "Site-equivalency analysis",
+      "kind": "planned analysis",
+      "facts": 3,
+      "claim_chars": 291,
+      "documents": 1
+    },
+    {
+      "entity_id": "process-performance-measure:buffer-exchange-completeness",
+      "name": "Buffer-exchange completeness",
+      "kind": "process performance measure",
+      "facts": 3,
+      "claim_chars": 197,
+      "documents": 2
+    },
+    {
+      "entity_id": "univariate-study:univariate-assessment-a-mab-concentration",
+      "name": "Univariate assessment (A-Mab concentration)",
+      "kind": "univariate study",
+      "facts": 3,
+      "claim_chars": 320,
+      "documents": 1
+    },
+    {
+      "entity_id": "univariate-study:univariate-assessment-operating-flow-rate",
+      "name": "Univariate assessment (Operating flow rate)",
+      "kind": "univariate study",
+      "facts": 3,
+      "claim_chars": 290,
+      "documents": 1
+    },
+    {
+      "entity_id": "univariate-study:univariate-ranging-ultrafiltration-diafiltration",
+      "name": "Univariate ranging (Ultrafiltration / Diafiltration)",
+      "kind": "univariate study",
+      "facts": 3,
+      "claim_chars": 249,
+      "documents": 1
+    },
+    {
+      "entity_id": "analytical-method:amv-3017",
+      "name": "AMV-3017",
+      "kind": "analytical method",
+      "facts": 4,
+      "claim_chars": 235,
+      "documents": 2
+    },
+    {
+      "entity_id": "process-performance-measure:depth-filter-throughput",
+      "name": "Depth-filter throughput",
+      "kind": "process performance measure",
+      "facts": 4,
+      "claim_chars": 298,
+      "documents": 2
+    },
+    {
+      "entity_id": "process-performance-measure:step-yield-ultrafiltration-diafiltration",
+      "name": "Step yield (Ultrafiltration / Diafiltration)",
+      "kind": "process performance measure",
+      "facts": 4,
+      "claim_chars": 217,
+      "documents": 2
+    },
+    {
+      "entity_id": "scale-down-model:bench-scale-uf-df-model",
+      "name": "Bench-scale UF/DF model",
+      "kind": "scale-down model",
+      "facts": 4,
+      "claim_chars": 329,
+      "documents": 1
+    },
+    {
+      "entity_id": "scale-down-model:scale-down-cation-exchange-column",
+      "name": "Scale-down cation-exchange column",
+      "kind": "scale-down model",
+      "facts": 4,
+      "claim_chars": 273,
+      "documents": 1
+    },
+    {
+      "entity_id": "scale-down-model:small-scale-spiking-model",
+      "name": "Small-scale spiking model",
+      "kind": "scale-down model",
+      "facts": 4,
+      "claim_chars": 322,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcmr-001",
+      "name": "PCMR-001",
+      "kind": "source document",
+      "facts": 4,
+      "claim_chars": 364,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcr-003",
+      "name": "PCR-003",
+      "kind": "source document",
+      "facts": 4,
+      "claim_chars": 198,
+      "documents": 1
+    },
+    {
+      "entity_id": "transfer-gap:gap-01",
+      "name": "GAP-01",
+      "kind": "transfer gap",
+      "facts": 4,
+      "claim_chars": 383,
+      "documents": 1
+    },
+    {
+      "entity_id": "transfer-gap:gap-02",
+      "name": "GAP-02",
+      "kind": "transfer gap",
+      "facts": 4,
+      "claim_chars": 376,
+      "documents": 1
+    },
+    {
+      "entity_id": "transfer-gap:gap-03",
+      "name": "GAP-03",
+      "kind": "transfer gap",
+      "facts": 4,
+      "claim_chars": 356,
+      "documents": 1
+    },
+    {
+      "entity_id": "transfer-gap:gap-04",
+      "name": "GAP-04",
+      "kind": "transfer gap",
+      "facts": 4,
+      "claim_chars": 401,
+      "documents": 1
+    },
+    {
+      "entity_id": "transfer-gap:gap-05",
+      "name": "GAP-05",
+      "kind": "transfer gap",
+      "facts": 4,
+      "claim_chars": 349,
+      "documents": 1
+    },
+    {
+      "entity_id": "transfer-gap:gap-06",
+      "name": "GAP-06",
+      "kind": "transfer gap",
+      "facts": 4,
+      "claim_chars": 420,
+      "documents": 1
+    },
+    {
+      "entity_id": "analytical-method:amv-3012",
+      "name": "AMV-3012",
+      "kind": "analytical method",
+      "facts": 5,
+      "claim_chars": 216,
+      "documents": 2
+    },
+    {
+      "entity_id": "analytical-method:amv-3014",
+      "name": "AMV-3014",
+      "kind": "analytical method",
+      "facts": 5,
+      "claim_chars": 219,
+      "documents": 2
+    },
+    {
+      "entity_id": "analytical-method:amv-3015",
+      "name": "AMV-3015",
+      "kind": "analytical method",
+      "facts": 5,
+      "claim_chars": 250,
+      "documents": 2
+    },
+    {
+      "entity_id": "analytical-method:amv-3016",
+      "name": "AMV-3016",
+      "kind": "analytical method",
+      "facts": 5,
+      "claim_chars": 234,
+      "documents": 2
+    },
+    {
+      "entity_id": "design-space:design-space-low-ph-viral-inactivation",
+      "name": "Design space (Low-pH Viral Inactivation)",
+      "kind": "design space",
+      "facts": 5,
+      "claim_chars": 400,
+      "documents": 1
+    },
+    {
+      "entity_id": "design-space:operating-region-cation-exchange-chromatography",
+      "name": "Operating region (Cation Exchange Chromatography)",
+      "kind": "design space",
+      "facts": 5,
+      "claim_chars": 384,
+      "documents": 1
+    },
+    {
+      "entity_id": "designed-experiment:response-surface-design-cation-exchange-chromatography",
+      "name": "Response-surface design (Cation Exchange Chromatography)",
+      "kind": "designed experiment",
+      "facts": 5,
+      "claim_chars": 306,
+      "documents": 2
+    },
+    {
+      "entity_id": "designed-experiment:response-surface-design-low-ph-viral-inactivation",
+      "name": "Response-surface design (Low-pH Viral Inactivation)",
+      "kind": "designed experiment",
+      "facts": 5,
+      "claim_chars": 302,
+      "documents": 2
+    },
+    {
+      "entity_id": "designed-experiment:response-surface-design-protein-a-chromatography",
+      "name": "Response-surface design (Protein A Chromatography)",
+      "kind": "designed experiment",
+      "facts": 5,
+      "claim_chars": 318,
+      "documents": 1
+    },
+    {
+      "entity_id": "designed-experiment:response-surface-design-small-virus-retentive-filtration",
+      "name": "Response-surface design (Small-Virus Retentive Filtration)",
+      "kind": "designed experiment",
+      "facts": 5,
+      "claim_chars": 290,
+      "documents": 2
+    },
+    {
+      "entity_id": "designed-experiment:screening-design-cation-exchange-chromatography",
+      "name": "Screening design (Cation Exchange Chromatography)",
+      "kind": "designed experiment",
+      "facts": 5,
+      "claim_chars": 333,
+      "documents": 1
+    },
+    {
+      "entity_id": "designed-experiment:screening-design-low-ph-viral-inactivation",
+      "name": "Screening design (Low-pH Viral Inactivation)",
+      "kind": "designed experiment",
+      "facts": 5,
+      "claim_chars": 340,
+      "documents": 1
+    },
+    {
+      "entity_id": "designed-experiment:screening-design-protein-a-chromatography",
+      "name": "Screening design (Protein A Chromatography)",
+      "kind": "designed experiment",
+      "facts": 5,
+      "claim_chars": 384,
+      "documents": 1
+    },
+    {
+      "entity_id": "designed-experiment:screening-design-small-virus-retentive-filtration",
+      "name": "Screening design (Small-Virus Retentive Filtration)",
+      "kind": "designed experiment",
+      "facts": 5,
+      "claim_chars": 309,
+      "documents": 1
+    },
+    {
+      "entity_id": "scale-down-model:scale-down-anion-exchange-column",
+      "name": "Scale-down anion-exchange column",
+      "kind": "scale-down model",
+      "facts": 5,
+      "claim_chars": 405,
+      "documents": 1
+    },
+    {
+      "entity_id": "scale-down-model:scale-down-virus-filtration-model",
+      "name": "Scale-down virus-filtration model",
+      "kind": "scale-down model",
+      "facts": 5,
+      "claim_chars": 343,
+      "documents": 1
+    },
+    {
+      "entity_id": "scale-down-model:small-scale-inactivation-model",
+      "name": "Small-scale inactivation model",
+      "kind": "scale-down model",
+      "facts": 5,
+      "claim_chars": 328,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcp-009",
+      "name": "PCP-009",
+      "kind": "source document",
+      "facts": 5,
+      "claim_chars": 213,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcp-010",
+      "name": "PCP-010",
+      "kind": "source document",
+      "facts": 5,
+      "claim_chars": 263,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:ptp-001",
+      "name": "PTP-001",
+      "kind": "source document",
+      "facts": 5,
+      "claim_chars": 207,
+      "documents": 1
+    },
+    {
+      "entity_id": "design-space:operating-region-protein-a-chromatography",
+      "name": "Operating region (Protein A Chromatography)",
+      "kind": "design space",
+      "facts": 6,
+      "claim_chars": 475,
+      "documents": 1
+    },
+    {
+      "entity_id": "design-space:operating-region-small-virus-retentive-filtration",
+      "name": "Operating region (Small-Virus Retentive Filtration)",
+      "kind": "design space",
+      "facts": 6,
+      "claim_chars": 327,
+      "documents": 1
+    },
+    {
+      "entity_id": "designed-experiment:screening-design-anion-exchange-chromatography",
+      "name": "Screening design (Anion Exchange Chromatography)",
+      "kind": "designed experiment",
+      "facts": 6,
+      "claim_chars": 354,
+      "documents": 1
+    },
+    {
+      "entity_id": "deviation:dev-003-01",
+      "name": "DEV-003-01",
+      "kind": "deviation",
+      "facts": 6,
+      "claim_chars": 313,
+      "documents": 1
+    },
+    {
+      "entity_id": "deviation:dev-003-02",
+      "name": "DEV-003-02",
+      "kind": "deviation",
+      "facts": 6,
+      "claim_chars": 380,
+      "documents": 1
+    },
+    {
+      "entity_id": "planned-analysis:proven-acceptable-range-analysis-anion-exchange-chromatography",
+      "name": "Proven acceptable range analysis (Anion Exchange Chromatography)",
+      "kind": "planned analysis",
+      "facts": 6,
+      "claim_chars": 425,
+      "documents": 1
+    },
+    {
+      "entity_id": "process-performance-measure:clarification-step-yield",
+      "name": "Clarification step yield",
+      "kind": "process performance measure",
+      "facts": 6,
+      "claim_chars": 296,
+      "documents": 2
+    },
+    {
+      "entity_id": "scale-down-model:bench-scale-clarification-model",
+      "name": "Bench-scale clarification model",
+      "kind": "scale-down model",
+      "facts": 6,
+      "claim_chars": 527,
+      "documents": 1
+    },
+    {
+      "entity_id": "scale-down-model:scale-down-protein-a-column",
+      "name": "Scale-down Protein A column",
+      "kind": "scale-down model",
+      "facts": 6,
+      "claim_chars": 564,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcmp-001",
+      "name": "PCMP-001",
+      "kind": "source document",
+      "facts": 6,
+      "claim_chars": 445,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcp-007",
+      "name": "PCP-007",
+      "kind": "source document",
+      "facts": 6,
+      "claim_chars": 298,
+      "documents": 1
+    },
+    {
+      "entity_id": "design-space:operating-region-anion-exchange-chromatography",
+      "name": "Operating region (Anion Exchange Chromatography)",
+      "kind": "design space",
+      "facts": 7,
+      "claim_chars": 541,
+      "documents": 1
+    },
+    {
+      "entity_id": "deviation:dev-008-03",
+      "name": "DEV-008-03",
+      "kind": "deviation",
+      "facts": 7,
+      "claim_chars": 448,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcp-003",
+      "name": "PCP-003",
+      "kind": "source document",
+      "facts": 7,
+      "claim_chars": 382,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcp-006",
+      "name": "PCP-006",
+      "kind": "source document",
+      "facts": 7,
+      "claim_chars": 360,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcp-008",
+      "name": "PCP-008",
+      "kind": "source document",
+      "facts": 7,
+      "claim_chars": 317,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcr-008",
+      "name": "PCR-008",
+      "kind": "source document",
+      "facts": 7,
+      "claim_chars": 297,
+      "documents": 1
+    },
+    {
+      "entity_id": "designed-experiment:response-surface-design-anion-exchange-chromatography",
+      "name": "Response-surface design (Anion Exchange Chromatography)",
+      "kind": "designed experiment",
+      "facts": 8,
+      "claim_chars": 418,
+      "documents": 1
+    },
+    {
+      "entity_id": "deviation:dev-008-01",
+      "name": "DEV-008-01",
+      "kind": "deviation",
+      "facts": 8,
+      "claim_chars": 539,
+      "documents": 1
+    },
+    {
+      "entity_id": "process-performance-measure:step-yield-small-virus-retentive-filtration",
+      "name": "Step yield (Small-Virus Retentive Filtration)",
+      "kind": "process performance measure",
+      "facts": 8,
+      "claim_chars": 411,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcr-006",
+      "name": "PCR-006",
+      "kind": "source document",
+      "facts": 8,
+      "claim_chars": 331,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcr-007",
+      "name": "PCR-007",
+      "kind": "source document",
+      "facts": 8,
+      "claim_chars": 346,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcr-009",
+      "name": "PCR-009",
+      "kind": "source document",
+      "facts": 8,
+      "claim_chars": 337,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcr-010",
+      "name": "PCR-010",
+      "kind": "source document",
+      "facts": 8,
+      "claim_chars": 355,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:ra-001",
+      "name": "RA-001",
+      "kind": "source document",
+      "facts": 8,
+      "claim_chars": 369,
+      "documents": 1
+    },
+    {
+      "entity_id": "design-space:design-space-production-bioreactor",
+      "name": "Design space (Production Bioreactor)",
+      "kind": "design space",
+      "facts": 9,
+      "claim_chars": 506,
+      "documents": 1
+    },
+    {
+      "entity_id": "designed-experiment:screening-design-production-bioreactor",
+      "name": "Screening design (Production Bioreactor)",
+      "kind": "designed experiment",
+      "facts": 9,
+      "claim_chars": 589,
+      "documents": 2
+    },
+    {
+      "entity_id": "deviation:dev-008-02",
+      "name": "DEV-008-02",
+      "kind": "deviation",
+      "facts": 9,
+      "claim_chars": 629,
+      "documents": 1
+    },
+    {
+      "entity_id": "in-process-attribute:xmulv-log-reduction-factor-small-virus-retentive-filtration",
+      "name": "XMuLV log reduction factor (Small-Virus Retentive Filtration)",
+      "kind": "in-process attribute",
+      "facts": 9,
+      "claim_chars": 490,
+      "documents": 1
+    },
+    {
+      "entity_id": "process-performance-measure:step-yield-anion-exchange-chromatography",
+      "name": "Step yield (Anion Exchange Chromatography)",
+      "kind": "process performance measure",
+      "facts": 9,
+      "claim_chars": 450,
+      "documents": 2
+    },
+    {
+      "entity_id": "source-document:pcr-004",
+      "name": "PCR-004",
+      "kind": "source document",
+      "facts": 9,
+      "claim_chars": 393,
+      "documents": 1
+    },
+    {
+      "entity_id": "source-document:pcr-005",
+      "name": "PCR-005",
+      "kind": "source document",
+      "facts": 9,
+      "claim_chars": 386,
+      "documents": 1
+    },
+    {
+      "entity_id": "designed-experiment:response-surface-design-production-bioreactor",
+      "name": "Response-surface design (Production Bioreactor)",
+      "kind": "designed experiment",
+      "facts": 10,
+      "claim_chars": 539,
+      "documents": 2
+    },
+    {
+      "entity_id": "process-parameter:basal-medium-concentration",
+      "name": "Basal medium concentration",
+      "kind": "process parameter",
+      "facts": 11,
+      "claim_chars": 401,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:dissolved-oxygen",
+      "name": "Dissolved oxygen",
+      "kind": "process parameter",
+      "facts": 11,
+      "claim_chars": 395,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:initial-viable-cell-conc",
+      "name": "Initial viable cell conc.",
+      "kind": "process parameter",
+      "facts": 11,
+      "claim_chars": 408,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:nutrient-feed-1-volume",
+      "name": "Nutrient feed-1 volume",
+      "kind": "process parameter",
+      "facts": 11,
+      "claim_chars": 384,
+      "documents": 3
+    },
+    {
+      "entity_id": "quality-attribute:host-cell-protein-hcp",
+      "name": "Host Cell Protein (HCP)",
+      "kind": "quality attribute",
+      "facts": 11,
+      "claim_chars": 457,
+      "documents": 4
+    },
+    {
+      "entity_id": "quality-attribute:residual-dna",
+      "name": "Residual DNA",
+      "kind": "quality attribute",
+      "facts": 11,
+      "claim_chars": 460,
+      "documents": 4
+    },
+    {
+      "entity_id": "unit-operation:cation-exchange-chromatography",
+      "name": "Cation Exchange Chromatography",
+      "kind": "unit operation",
+      "facts": 11,
+      "claim_chars": 688,
+      "documents": 3
+    },
+    {
+      "entity_id": "unit-operation:low-ph-viral-inactivation",
+      "name": "Low-pH Viral Inactivation",
+      "kind": "unit operation",
+      "facts": 11,
+      "claim_chars": 638,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:a-mab-concentration",
+      "name": "A-Mab concentration",
+      "kind": "process parameter",
+      "facts": 12,
+      "claim_chars": 429,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:bed-height",
+      "name": "Bed height",
+      "kind": "process parameter",
+      "facts": 12,
+      "claim_chars": 419,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:elution-flow-rate",
+      "name": "Elution flow rate",
+      "kind": "process parameter",
+      "facts": 12,
+      "claim_chars": 442,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:operating-temperature",
+      "name": "Operating temperature",
+      "kind": "process parameter",
+      "facts": 12,
+      "claim_chars": 419,
+      "documents": 3
+    },
+    {
+      "entity_id": "source-document:pcp-004",
+      "name": "PCP-004",
+      "kind": "source document",
+      "facts": 12,
+      "claim_chars": 570,
+      "documents": 1
+    },
+    {
+      "entity_id": "in-process-attribute:xmulv-log-reduction-factor-anion-exchange-chromatography",
+      "name": "XMuLV log reduction factor (Anion Exchange Chromatography)",
+      "kind": "in-process attribute",
+      "facts": 13,
+      "claim_chars": 658,
+      "documents": 1
+    },
+    {
+      "entity_id": "process-parameter:culture-duration",
+      "name": "Culture duration",
+      "kind": "process parameter",
+      "facts": 13,
+      "claim_chars": 458,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:culture-ph",
+      "name": "Culture pH",
+      "kind": "process parameter",
+      "facts": 13,
+      "claim_chars": 471,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:culture-temperature",
+      "name": "Culture temperature",
+      "kind": "process parameter",
+      "facts": 13,
+      "claim_chars": 450,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:dissolved-co2-pco2",
+      "name": "Dissolved CO2 (pCO2)",
+      "kind": "process parameter",
+      "facts": 13,
+      "claim_chars": 461,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:osmolality",
+      "name": "Osmolality",
+      "kind": "process parameter",
+      "facts": 13,
+      "claim_chars": 465,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-performance-measure:step-yield-cation-exchange-chromatography",
+      "name": "Step yield (Cation Exchange Chromatography)",
+      "kind": "process performance measure",
+      "facts": 13,
+      "claim_chars": 660,
+      "documents": 1
+    },
+    {
+      "entity_id": "unit-operation:small-virus-retentive-filtration",
+      "name": "Small-Virus Retentive Filtration",
+      "kind": "unit operation",
+      "facts": 13,
+      "claim_chars": 688,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:elution-buffer-ph-cation-exchange-chromatography",
+      "name": "Elution buffer pH (Cation Exchange Chromatography)",
+      "kind": "process parameter",
+      "facts": 14,
+      "claim_chars": 493,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:elution-stop-collect",
+      "name": "Elution stop collect",
+      "kind": "process parameter",
+      "facts": 14,
+      "claim_chars": 497,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:final-ds-concentration",
+      "name": "Final DS concentration",
+      "kind": "process parameter",
+      "facts": 14,
+      "claim_chars": 511,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:hold-time",
+      "name": "Hold time",
+      "kind": "process parameter",
+      "facts": 14,
+      "claim_chars": 501,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:load-wash-conductivity",
+      "name": "Load/Wash conductivity",
+      "kind": "process parameter",
+      "facts": 14,
+      "claim_chars": 469,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:number-of-diavolumes",
+      "name": "Number of diavolumes",
+      "kind": "process parameter",
+      "facts": 14,
+      "claim_chars": 473,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:operating-flow-rate",
+      "name": "Operating flow rate",
+      "kind": "process parameter",
+      "facts": 14,
+      "claim_chars": 576,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:protein-load-cation-exchange-chromatography",
+      "name": "Protein load (Cation Exchange Chromatography)",
+      "kind": "process parameter",
+      "facts": 14,
+      "claim_chars": 493,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:temperature",
+      "name": "Temperature",
+      "kind": "process parameter",
+      "facts": 14,
+      "claim_chars": 497,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:transmembrane-pressure",
+      "name": "Transmembrane pressure",
+      "kind": "process parameter",
+      "facts": 14,
+      "claim_chars": 499,
+      "documents": 3
+    },
+    {
+      "entity_id": "unit-operation:ultrafiltration-diafiltration",
+      "name": "Ultrafiltration / Diafiltration",
+      "kind": "unit operation",
+      "facts": 14,
+      "claim_chars": 790,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:centrifugation-rcf",
+      "name": "Centrifugation (rcf)",
+      "kind": "process parameter",
+      "facts": 15,
+      "claim_chars": 696,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:depth-filter-load",
+      "name": "Depth filter load",
+      "kind": "process parameter",
+      "facts": 15,
+      "claim_chars": 676,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:elution-buffer-ph",
+      "name": "Elution buffer pH",
+      "kind": "process parameter",
+      "facts": 15,
+      "claim_chars": 560,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:end-of-pool-collect",
+      "name": "End of pool collect",
+      "kind": "process parameter",
+      "facts": 15,
+      "claim_chars": 526,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:filtration-pressure",
+      "name": "Filtration pressure",
+      "kind": "process parameter",
+      "facts": 15,
+      "claim_chars": 542,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:inactivation-ph",
+      "name": "Inactivation pH",
+      "kind": "process parameter",
+      "facts": 15,
+      "claim_chars": 530,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:load-flow-rate",
+      "name": "Load flow rate",
+      "kind": "process parameter",
+      "facts": 15,
+      "claim_chars": 533,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:protein-load",
+      "name": "Protein load",
+      "kind": "process parameter",
+      "facts": 15,
+      "claim_chars": 559,
+      "documents": 3
+    },
+    {
+      "entity_id": "unit-operation:protein-a-chromatography",
+      "name": "Protein A Chromatography",
+      "kind": "unit operation",
+      "facts": 15,
+      "claim_chars": 843,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:equil-wash-1-conductivity",
+      "name": "Equil/Wash-1 conductivity",
+      "kind": "process parameter",
+      "facts": 16,
+      "claim_chars": 624,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:filtration-volume-load",
+      "name": "Filtration volume (load)",
+      "kind": "process parameter",
+      "facts": 16,
+      "claim_chars": 555,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:load-conductivity",
+      "name": "Load conductivity",
+      "kind": "process parameter",
+      "facts": 16,
+      "claim_chars": 647,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:load-ph",
+      "name": "Load pH",
+      "kind": "process parameter",
+      "facts": 16,
+      "claim_chars": 647,
+      "documents": 3
+    },
+    {
+      "entity_id": "process-parameter:post-clarification-turbidity",
+      "name": "Post-clarification turbidity",
+      "kind": "process parameter",
+      "facts": 16,
+      "claim_chars": 544,
+      "documents": 3
+    },
+    {
+      "entity_id": "quality-attribute:afucosylation",
+      "name": "Afucosylation",
+      "kind": "quality attribute",
+      "facts": 16,
+      "claim_chars": 698,
+      "documents": 4
+    },
+    {
+      "entity_id": "quality-attribute:high-mannose",
+      "name": "High Mannose",
+      "kind": "quality attribute",
+      "facts": 16,
+      "claim_chars": 698,
+      "documents": 4
+    },
+    {
+      "entity_id": "quality-attribute:viral-clearance-mvm-parvovirus",
+      "name": "Viral clearance — MVM (parvovirus)",
+      "kind": "quality attribute",
+      "facts": 16,
+      "claim_chars": 714,
+      "documents": 5
+    },
+    {
+      "entity_id": "product:a-mab",
+      "name": "A-Mab",
+      "kind": "product",
+      "facts": 18,
+      "claim_chars": 743,
+      "documents": 4
+    },
+    {
+      "entity_id": "quality-attribute:galactosylation-total-gal",
+      "name": "Galactosylation (total %Gal)",
+      "kind": "quality attribute",
+      "facts": 18,
+      "claim_chars": 783,
+      "documents": 4
+    },
+    {
+      "entity_id": "source-document:pcp-005",
+      "name": "PCP-005",
+      "kind": "source document",
+      "facts": 18,
+      "claim_chars": 878,
+      "documents": 1
+    },
+    {
+      "entity_id": "unit-operation:anion-exchange-chromatography",
+      "name": "Anion Exchange Chromatography",
+      "kind": "unit operation",
+      "facts": 18,
+      "claim_chars": 1057,
+      "documents": 3
+    },
+    {
+      "entity_id": "unit-operation:harvest-and-clarification",
+      "name": "Harvest and Clarification",
+      "kind": "unit operation",
+      "facts": 18,
+      "claim_chars": 1137,
+      "documents": 3
+    },
+    {
+      "entity_id": "in-process-attribute:eluate-pool-hcp-cation-exchange-chromatography",
+      "name": "Eluate-pool HCP (Cation Exchange Chromatography)",
+      "kind": "in-process attribute",
+      "facts": 19,
+      "claim_chars": 921,
+      "documents": 1
+    },
+    {
+      "entity_id": "in-process-attribute:mvm-log-reduction-factor-small-virus-retentive-filtration",
+      "name": "MVM log reduction factor (Small-Virus Retentive Filtration)",
+      "kind": "in-process attribute",
+      "facts": 19,
+      "claim_chars": 950,
+      "documents": 2
+    },
+    {
+      "entity_id": "process-parameter:protein-load-anion-exchange-chromatography",
+      "name": "Protein load (Anion Exchange Chromatography)",
+      "kind": "process parameter",
+      "facts": 19,
+      "claim_chars": 836,
+      "documents": 3
+    },
+    {
+      "entity_id": "quality-attribute:acidic-charge-variants-deamidation",
+      "name": "Acidic charge variants (deamidation)",
+      "kind": "quality attribute",
+      "facts": 20,
+      "claim_chars": 872,
+      "documents": 5
+    },
+    {
+      "entity_id": "in-process-attribute:mvm-log-reduction-factor-anion-exchange-chromatography",
+      "name": "MVM log reduction factor (Anion Exchange Chromatography)",
+      "kind": "in-process attribute",
+      "facts": 21,
+      "claim_chars": 1099,
+      "documents": 1
+    },
+    {
+      "entity_id": "unit-operation:production-bioreactor",
+      "name": "Production Bioreactor",
+      "kind": "unit operation",
+      "facts": 21,
+      "claim_chars": 1328,
+      "documents": 3
+    },
+    {
+      "entity_id": "quality-attribute:leached-protein-a",
+      "name": "Leached Protein A",
+      "kind": "quality attribute",
+      "facts": 22,
+      "claim_chars": 1077,
+      "documents": 4
+    },
+    {
+      "entity_id": "in-process-attribute:eluate-pool-aggregate-cation-exchange-chromatography",
+      "name": "Eluate-pool aggregate (Cation Exchange Chromatography)",
+      "kind": "in-process attribute",
+      "facts": 24,
+      "claim_chars": 1161,
+      "documents": 2
+    },
+    {
+      "entity_id": "process-performance-measure:step-yield",
+      "name": "Step yield",
+      "kind": "process performance measure",
+      "facts": 24,
+      "claim_chars": 1072,
+      "documents": 1
+    },
+    {
+      "entity_id": "in-process-attribute:pool-hcp-anion-exchange-chromatography",
+      "name": "Pool HCP (Anion Exchange Chromatography)",
+      "kind": "in-process attribute",
+      "facts": 27,
+      "claim_chars": 1378,
+      "documents": 2
+    },
+    {
+      "entity_id": "in-process-attribute:eluate-pool-hcp",
+      "name": "Eluate-pool HCP",
+      "kind": "in-process attribute",
+      "facts": 30,
+      "claim_chars": 1353,
+      "documents": 1
+    },
+    {
+      "entity_id": "quality-attribute:viral-clearance-xmulv-enveloped",
+      "name": "Viral clearance — XMuLV (enveloped)",
+      "kind": "quality attribute",
+      "facts": 32,
+      "claim_chars": 1393,
+      "documents": 6
+    },
+    {
+      "entity_id": "quality-attribute:aggregates-hmw",
+      "name": "Aggregates (HMW)",
+      "kind": "quality attribute",
+      "facts": 33,
+      "claim_chars": 1454,
+      "documents": 6
+    }
+  ],
+  "coverage": [
+    {
+      "document_id": "doc_pcr_003_bioreactor_abb91265",
+      "title": "Process Characterization Report",
+      "sections": 43,
+      "covered": 9,
+      "facts": 103,
+      "references": 103,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcmr_001_master_report_ee280d03",
+      "title": "Process Characterization Master Report",
+      "sections": 15,
+      "covered": 4,
+      "facts": 40,
+      "references": 40,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcp_003_bioreactor_78f59cca",
+      "title": "Process Characterization Plan",
+      "sections": 37,
+      "covered": 10,
+      "facts": 116,
+      "references": 116,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcmp_001_master_plan_b21f7b88",
+      "title": "Process Characterization Master Plan",
+      "sections": 18,
+      "covered": 5,
+      "facts": 73,
+      "references": 73,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcp_010_ufdf_a1d7c8cd",
+      "title": "Process Characterization Plan",
+      "sections": 25,
+      "covered": 7,
+      "facts": 34,
+      "references": 34,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcp_005_protein_a_526421aa",
+      "title": "Process Characterization Plan",
+      "sections": 28,
+      "covered": 8,
+      "facts": 64,
+      "references": 64,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcp_006_viral_inactivation_d4455ccf",
+      "title": "Process Characterization Plan",
+      "sections": 28,
+      "covered": 8,
+      "facts": 45,
+      "references": 45,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcp_007_cex_92ce8a39",
+      "title": "Process Characterization Plan",
+      "sections": 28,
+      "covered": 8,
+      "facts": 50,
+      "references": 50,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcp_009_virus_filtration_10c80e5c",
+      "title": "Process Characterization Plan",
+      "sections": 28,
+      "covered": 9,
+      "facts": 32,
+      "references": 32,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcr_008_aex_9fbdd08e",
+      "title": "Process Characterization Report",
+      "sections": 43,
+      "covered": 14,
+      "facts": 145,
+      "references": 145,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcr_009_virus_filtration_ca3b5d67",
+      "title": "Process Characterization Report",
+      "sections": 37,
+      "covered": 13,
+      "facts": 73,
+      "references": 73,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcp_004_harvest_35fd0c1e",
+      "title": "Process Characterization Plan",
+      "sections": 25,
+      "covered": 9,
+      "facts": 42,
+      "references": 42,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcr_010_ufdf_9c6cbf71",
+      "title": "Process Characterization Report",
+      "sections": 30,
+      "covered": 11,
+      "facts": 39,
+      "references": 39,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_ra_001_risk_assessment_a063b6e7",
+      "title": "Pre-Characterization Process Risk Assessment",
+      "sections": 16,
+      "covered": 6,
+      "facts": 168,
+      "references": 168,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_ptp_001_transfer_b7874de5",
+      "title": "Process Transfer Plan",
+      "sections": 21,
+      "covered": 8,
+      "facts": 47,
+      "references": 47,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcr_007_cex_79aefda9",
+      "title": "Process Characterization Report",
+      "sections": 37,
+      "covered": 17,
+      "facts": 99,
+      "references": 99,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcr_006_viral_inactivation_57b04fdc",
+      "title": "Process Characterization Report",
+      "sections": 37,
+      "covered": 18,
+      "facts": 85,
+      "references": 85,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcp_008_aex_25ebdb86",
+      "title": "Process Characterization Plan",
+      "sections": 30,
+      "covered": 15,
+      "facts": 103,
+      "references": 103,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcr_004_harvest_4059a33a",
+      "title": "Process Characterization Report",
+      "sections": 30,
+      "covered": 17,
+      "facts": 67,
+      "references": 67,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    },
+    {
+      "document_id": "doc_pcr_005_protein_a_506797e8",
+      "title": "Process Characterization Report",
+      "sections": 37,
+      "covered": 22,
+      "facts": 134,
+      "references": 134,
+      "references_without_element": 0,
+      "references_unresolved": 0
+    }
+  ],
+  "declared_counts": [
+    {
+      "page": "A-Mab",
+      "entity_type": "product",
+      "predicate": "has characterized process parameters",
+      "object": "37 process parameters",
+      "quote": "Of the 37 process parameters characterized across the train, 21 are critical (1 CPP and 20 WC-CPP), and are the parameters whose commercial-scale control the transfer must confirm; the remaining 10 KPP and 6 GPP are transferred as process-performance and general controls.",
+      "declared": 37,
+      "kind": "process parameter",
+      "pages_of_kind": 37,
+      "pages_citing_document": 0,
+      "agrees_at": "corpus"
+    },
+    {
+      "page": "A-Mab",
+      "entity_type": "product",
+      "predicate": "has process train of",
+      "object": "8 unit operations",
+      "quote": "The A-Mab DS process comprises the 8 unit operations of Table 2, operated at 15,000 L with a nominal titre of 4.37 g/L.",
+      "declared": 8,
+      "kind": "unit operation",
+      "pages_of_kind": 8,
+      "pages_citing_document": 0,
+      "agrees_at": "corpus"
+    },
+    {
+      "page": "PCMP-001",
+      "entity_type": "source document",
+      "predicate": "governs the characterization of",
+      "object": "37 process parameters against 10 drug-substance CQAs",
+      "quote": "The scope comprises the characterization of 37 process parameters against 10 drug-substance CQAs.",
+      "declared": 37,
+      "kind": "process parameter",
+      "pages_of_kind": 37,
+      "pages_citing_document": 0,
+      "agrees_at": "corpus"
+    },
+    {
+      "page": "PCR-003",
+      "entity_type": "source document",
+      "predicate": "records deviations",
+      "object": "2 deviations",
+      "quote": "2 deviations were recorded during execution (§13).",
+      "declared": 2,
+      "kind": "deviation",
+      "pages_of_kind": 5,
+      "pages_citing_document": 2,
+      "agrees_at": "document"
+    },
+    {
+      "page": "PCR-003",
+      "entity_type": "source document",
+      "predicate": "reports the characterization of",
+      "object": "9 process parameters",
+      "quote": "9 process parameters were characterized and classified, of which 5 are well-controlled critical process parameters (WC-CPP), 3 are key process parameters (KPP) and 1 is a general process parameter (GPP).",
+      "declared": 9,
+      "kind": "process parameter",
+      "pages_of_kind": 37,
+      "pages_citing_document": 9,
+      "agrees_at": "document"
+    },
+    {
+      "page": "PCR-004",
+      "entity_type": "source document",
+      "predicate": "reports the characterization of",
+      "object": "3 process parameters",
+      "quote": "3 process parameters were evaluated one factor at a time.",
+      "declared": 3,
+      "kind": "process parameter",
+      "pages_of_kind": 37,
+      "pages_citing_document": 3,
+      "agrees_at": "document"
+    },
+    {
+      "page": "PCR-008",
+      "entity_type": "source document",
+      "predicate": "reports the characterization of",
+      "object": "5 process parameters",
+      "quote": "The study characterized 5 process parameters, of which 4 were studied multivariately and one univariately, and all of them were classified as well-controlled critical process parameters (WC-CPP).",
+      "declared": 5,
+      "kind": "process parameter",
+      "pages_of_kind": 37,
+      "pages_citing_document": 5,
+      "agrees_at": "document"
+    },
+    {
+      "page": "PCR-010",
+      "entity_type": "source document",
+      "predicate": "reports the characterization of",
+      "object": "3 process parameters",
+      "quote": "3 process parameters were evaluated one factor at a time.",
+      "declared": 3,
+      "kind": "process parameter",
+      "pages_of_kind": 37,
+      "pages_citing_document": 3,
+      "agrees_at": "document"
+    },
+    {
+      "page": "Production Bioreactor",
+      "entity_type": "unit operation",
+      "predicate": "has parameters in scope",
+      "object": "9 process parameters",
+      "quote": "The scope of this plan is the production bioreactor from inoculation to the end of culture, covering the 9 process parameters listed in Table 6 over the ranges given there.",
+      "declared": 9,
+      "kind": "process parameter",
+      "pages_of_kind": 37,
+      "pages_citing_document": 9,
+      "agrees_at": "document"
+    },
+    {
+      "page": "Production Bioreactor",
+      "entity_type": "unit operation",
+      "predicate": "has quality attributes assigned",
+      "object": "7 quality attributes",
+      "quote": "7 quality attributes are assigned to this step, and Table 4 gives their drug substance acceptance criteria together with the criticality assigned to each.",
+      "declared": 7,
+      "kind": "quality attribute",
+      "pages_of_kind": 10,
+      "pages_citing_document": 0,
+      "agrees_at": "neither"
+    }
+  ],
+  "unparsed_counts": [
+    {
+      "page": "Response-surface design (Anion Exchange Chromatography)",
+      "predicate": "has axial runs",
+      "object": "8 axial runs",
+      "number": 8,
+      "noun": "axial runs"
+    },
+    {
+      "page": "Response-surface design (Anion Exchange Chromatography)",
+      "predicate": "has centre-point replicates",
+      "object": "4 centre points",
+      "number": 4,
+      "noun": "centre points"
+    },
+    {
+      "page": "Screening design (Anion Exchange Chromatography)",
+      "predicate": "has centre-point replicates",
+      "object": "3 centre points",
+      "number": 3,
+      "noun": "centre points"
+    },
+    {
+      "page": "Production Bioreactor",
+      "predicate": "has proven acceptable ranges equal to the characterization ranges",
+      "object": "all 20 combinations",
+      "number": 20,
+      "noun": "combinations"
+    },
+    {
+      "page": "Design space (Production Bioreactor)",
+      "predicate": "excludes corner at culture duration",
+      "object": "15 days",
+      "number": 15,
+      "noun": "days"
+    },
+    {
+      "page": "A-Mab",
+      "predicate": "has drug-substance CQAs",
+      "object": "10 drug-substance CQAs",
+      "number": 10,
+      "noun": "drug-substance CQAs"
+    },
+    {
+      "page": "PCMP-001",
+      "predicate": "governs the characterization of",
+      "object": "37 process parameters against 10 drug-substance CQAs",
+      "number": 10,
+      "noun": "drug-substance CQAs"
+    },
+    {
+      "page": "Response-surface design (Anion Exchange Chromatography)",
+      "predicate": "has factorial runs",
+      "object": "16 factorial runs",
+      "number": 16,
+      "noun": "factorial runs"
+    },
+    {
+      "page": "A-Mab",
+      "predicate": "has drug-substance concentration",
+      "object": "75 g/L",
+      "number": 75,
+      "noun": "g"
+    },
+    {
+      "page": "Ultrafiltration / Diafiltration",
+      "predicate": "delivers at target concentration",
+      "object": "75 g/L",
+      "number": 75,
+      "noun": "g"
+    },
+    {
+      "page": "Proven acceptable range analysis (Anion Exchange Chromatography)",
+      "predicate": "has propagated draws",
+      "object": "2,000 draws at each of 81 grid points",
+      "number": 81,
+      "noun": "grid points"
+    },
+    {
+      "page": "DEV-008-01",
+      "predicate": "has hold duration",
+      "object": "36 hours",
+      "number": 36,
+      "noun": "hours"
+    },
+    {
+      "page": "DEV-008-02",
+      "predicate": "has verification runs",
+      "object": "3 in total",
+      "number": 3,
+      "noun": "in total"
+    },
+    {
+      "page": "Filtration volume (load)",
+      "predicate": "has load limit",
+      "object": "105 L/m²",
+      "number": 105,
+      "noun": "L"
+    },
+    {
+      "page": "Operating region (Small-Virus Retentive Filtration)",
+      "predicate": "has load limit",
+      "object": "105 L/m²",
+      "number": 105,
+      "noun": "L"
+    },
+    {
+      "page": "Low-pH Viral Inactivation",
+      "predicate": "has MVM clearance contribution",
+      "object": "0 log₁₀",
+      "number": 0,
+      "noun": "log₁₀"
+    },
+    {
+      "page": "Screening design (Anion Exchange Chromatography)",
+      "predicate": "estimates",
+      "object": "all 4 main effects and all 6 two-factor interactions",
+      "number": 4,
+      "noun": "main effects and"
+    },
+    {
+      "page": "DEV-008-02",
+      "predicate": "has specified collection threshold",
+      "object": "120 mAU",
+      "number": 120,
+      "noun": "mAU"
+    },
+    {
+      "page": "DEV-008-02",
+      "predicate": "has executed collection threshold",
+      "object": "180 mAU",
+      "number": 180,
+      "noun": "mAU"
+    },
+    {
+      "page": "Design space (Production Bioreactor)",
+      "predicate": "excludes corner at dissolved CO2",
+      "object": "40 mmHg",
+      "number": 40,
+      "noun": "mmHg"
+    },
+    {
+      "page": "DEV-008-01",
+      "predicate": "has observed pool HCP",
+      "object": "150 ng/mg",
+      "number": 150,
+      "noun": "ng"
+    },
+    {
+      "page": "DEV-008-01",
+      "predicate": "has corresponding maximum in the re-executed design",
+      "object": "36 ng/mg",
+      "number": 36,
+      "noun": "ng"
+    },
+    {
+      "page": "Eluate-pool HCP (Cation Exchange Chromatography)",
+      "predicate": "has value at nominal condition",
+      "object": "117 ng/mg",
+      "number": 117,
+      "noun": "ng"
+    },
+    {
+      "page": "Eluate-pool HCP (Cation Exchange Chromatography)",
+      "predicate": "has value at nominal condition",
+      "object": "approximately 134 ng/mg",
+      "number": 134,
+      "noun": "ng"
+    },
+    {
+      "page": "Operating region (Protein A Chromatography)",
+      "predicate": "holds the eluate-pool HCP low enough that",
+      "object": "the polishing steps clear the drug-substance HCP to its ≤ 100 ng/mg limit",
+      "number": 100,
+      "noun": "ng"
+    },
+    {
+      "page": "Post-clarification turbidity",
+      "predicate": "has measured value",
+      "object": "5 NTU",
+      "number": 5,
+      "noun": "NTU"
+    },
+    {
+      "page": "Production Bioreactor",
+      "predicate": "has quality-linked parameters",
+      "object": "5 of the 9 parameters",
+      "number": 5,
+      "noun": "of the"
+    },
+    {
+      "page": "PCP-004",
+      "predicate": "has parameters in scope",
+      "object": "3 parameters",
+      "number": 3,
+      "noun": "parameters"
+    },
+    {
+      "page": "Production Bioreactor",
+      "predicate": "has quality-linked parameters",
+      "object": "5 of the 9 parameters",
+      "number": 9,
+      "noun": "parameters"
+    },
+    {
+      "page": "Univariate ranging (Ultrafiltration / Diafiltration)",
+      "predicate": "evaluates",
+      "object": "3 parameters",
+      "number": 3,
+      "noun": "parameters"
+    },
+    {
+      "page": "Proven acceptable range analysis (Anion Exchange Chromatography)",
+      "predicate": "requires in the propagated analysis",
+      "object": "the 95 per cent predictive interval",
+      "number": 95,
+      "noun": "per cent predictive"
+    },
+    {
+      "page": "PCMR-001",
+      "predicate": "consolidates",
+      "object": "the 8 per-unit-operation reports (PCR-003 … PCR-010)",
+      "number": 8,
+      "noun": "per-unit-operation reports"
+    },
+    {
+      "page": "Leached Protein A",
+      "predicate": "is cleared to",
+      "object": "far below its 5 ppm limit",
+      "number": 5,
+      "noun": "ppm limit"
+    },
+    {
+      "page": "PCR-004",
+      "predicate": "has structure basis",
+      "object": "the Stage 1 Process Design Report of PDA TR 60 §3.11",
+      "number": 1,
+      "noun": "Process Design Report"
+    },
+    {
+      "page": "PCR-005",
+      "predicate": "has structure basis",
+      "object": "the Stage 1 Process Design Report of PDA TR 60 §3.11",
+      "number": 1,
+      "noun": "Process Design Report"
+    },
+    {
+      "page": "PPQ and batch strategy",
+      "predicate": "has capability-model basis",
+      "object": "5 qualification batches",
+      "number": 5,
+      "noun": "qualification batches"
+    },
+    {
+      "page": "DEV-003-02",
+      "predicate": "has verification replicates",
+      "object": "3 replicates under AMV-3010",
+      "number": 3,
+      "noun": "replicates under AMV-3010"
+    },
+    {
+      "page": "Response-surface design (Anion Exchange Chromatography)",
+      "predicate": "has total runs",
+      "object": "28 runs",
+      "number": 28,
+      "noun": "runs"
+    },
+    {
+      "page": "Response-surface design (Cation Exchange Chromatography)",
+      "predicate": "has total runs",
+      "object": "28 runs",
+      "number": 28,
+      "noun": "runs"
+    },
+    {
+      "page": "Response-surface design (Low-pH Viral Inactivation)",
+      "predicate": "has total runs",
+      "object": "18 runs",
+      "number": 18,
+      "noun": "runs"
+    },
+    {
+      "page": "Response-surface design (Production Bioreactor)",
+      "predicate": "has total runs",
+      "object": "28 runs",
+      "number": 28,
+      "noun": "runs"
+    },
+    {
+      "page": "Response-surface design (Protein A Chromatography)",
+      "predicate": "has total runs",
+      "object": "28 runs",
+      "number": 28,
+      "noun": "runs"
+    },
+    {
+      "page": "Response-surface design (Small-Virus Retentive Filtration)",
+      "predicate": "has total runs",
+      "object": "12 runs",
+      "number": 12,
+      "noun": "runs"
+    },
+    {
+      "page": "Screening design (Anion Exchange Chromatography)",
+      "predicate": "has total runs",
+      "object": "19 runs",
+      "number": 19,
+      "noun": "runs"
+    },
+    {
+      "page": "Screening design (Cation Exchange Chromatography)",
+      "predicate": "has total runs",
+      "object": "19 runs",
+      "number": 19,
+      "noun": "runs"
+    },
+    {
+      "page": "Screening design (Low-pH Viral Inactivation)",
+      "predicate": "has total runs",
+      "object": "11 runs",
+      "number": 11,
+      "noun": "runs"
+    },
+    {
+      "page": "Screening design (Production Bioreactor)",
+      "predicate": "has total runs",
+      "object": "19 runs",
+      "number": 19,
+      "noun": "runs"
+    },
+    {
+      "page": "Screening design (Protein A Chromatography)",
+      "predicate": "has total runs",
+      "object": "19 runs",
+      "number": 19,
+      "noun": "runs"
+    },
+    {
+      "page": "Screening design (Small-Virus Retentive Filtration)",
+      "predicate": "has total runs",
+      "object": "7 runs",
+      "number": 7,
+      "noun": "runs"
+    },
+    {
+      "page": "Screening design (Production Bioreactor)",
+      "predicate": "has design type",
+      "object": "a two-level fractional factorial in the 5 screening factors",
+      "number": 5,
+      "noun": "screening factors"
+    },
+    {
+      "page": "Response-surface design (Anion Exchange Chromatography)",
+      "predicate": "is fitted with",
+      "object": "a full quadratic model of 15 terms",
+      "number": 15,
+      "noun": "terms"
+    },
+    {
+      "page": "Screening design (Anion Exchange Chromatography)",
+      "predicate": "estimates",
+      "object": "all 4 main effects and all 6 two-factor interactions",
+      "number": 6,
+      "noun": "two-factor interactions"
+    }
+  ]
+}

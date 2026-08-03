@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "concepts/Bed height.md",
+                "file": "_Index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bed height"
+              "title": "_Index"
             }
           }
         ]
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 574.3359375
   },
   "right": {
     "id": "60a11f9922582926",
@@ -185,43 +185,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "c6f4c557a9ba4d2d",
+  "active": "f423d2817a1f7ba4",
   "lastOpenFiles": [
-    "records/DEV-003-02.md",
-    "records/LOT-CEX-8842.md",
-    "records/GAP-01.md",
+    "templates/fit_process_summary_r1_1.md",
+    "templates/fit_process_summary_r1_1.json",
+    "templates/qualifier_fit.md",
+    "templates/qualifier_fit.json",
+    "concepts/Filtration pressure.md",
     "_Index.md",
+    "concepts/Hold time.md",
+    "concepts/A-Mab concentration.md",
     "records/Scale-down cation-exchange column.md",
-    "raw/RA-001_risk_assessment.docx",
-    "raw/PTP-001_transfer.docx",
-    "records/GAP-06.md",
-    "records/GAP-05.md",
-    "records/GAP-04.md",
-    "records/GAP-03.md",
-    "records/GAP-02.md",
+    "records/Univariate ranging (Ultrafiltration - Diafiltration).md",
+    "templates/page_fit.md",
+    "templates/page_fit.json",
+    "records/Scale-down virus-filtration model.md",
+    "records/Bench-scale UF-DF model.md",
+    "_Sources.md",
+    "sources/PCR-003.md",
+    "templates/proposals/process_summary.md",
+    "site.html",
+    "sources/PCP-008.md",
+    "templates/proposals/process_summary.recommended.json",
+    "templates/proposals/process_summary.json",
+    "README.md",
+    "_Ontology.md",
+    "templates/proposals",
+    "templates/fit_transfer_briefing.json",
+    "templates/fit_transfer_briefing.md",
+    "summaries/process_summary.md",
+    "templates/fit_process_summary.json",
+    "templates/fit_process_summary.md",
+    "templates",
+    "concepts/Bed height.md",
     "sources/RA-001.md",
     "sources/PTP-001.md",
-    "records/Site-equivalency analysis.md",
-    "records/PPQ and batch strategy.md",
-    "raw/PCR-010_ufdf.docx",
-    "raw/PCP-010_ufdf.docx",
-    "records/Univariate ranging (Ultrafiltration - Diafiltration).md",
-    "references/SOP-2013.md",
     "sources/PCR-010.md",
-    "sources/PCP-010.md",
-    "records/Bench-scale UF-DF model.md",
-    "concepts/Step yield (Ultrafiltration - Diafiltration).md",
-    "concepts/Buffer-exchange completeness.md",
-    "concepts/Transmembrane pressure.md",
-    "concepts/Number of diavolumes.md",
-    "concepts/Final DS concentration.md",
-    "references/AMV-3019.md",
-    "raw/PCR-009_virus_filtration.docx",
-    "raw/PCP-009_virus_filtration.docx",
-    "references/SOP-2012.md",
-    "raw/PCR-008_aex.docx",
-    "raw/PCP-008_aex.docx",
-    "raw/PCR-007_cex.docx",
-    "raw/PCP-007_cex.docx"
+    "sources/PCR-009.md",
+    "sources/PCR-008.md"
   ]
 }

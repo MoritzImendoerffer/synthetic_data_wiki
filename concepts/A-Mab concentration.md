@@ -21,20 +21,20 @@ A process parameter of the low-pH viral inactivation step.
 
 ## Facts
 
-| Predicate | Value | Source |
-|---|---|---|
-| has assigned study type | univariate | doc_ra_001_risk_assessment_a063b6e7 · 5. Process-parameter risk ranking and study-type assignment · el0075:5842-6095 |
-| has characterization priority | Low | doc_ra_001_risk_assessment_a063b6e7 · 5. Process-parameter risk ranking and study-type assignment · el0075:5842-6095 |
-| has final classification | GPP | doc_pcr_006_viral_inactivation_57b04fdc · 4.1 Factors, ranges and the knowledge space · el0105:455-545 |
-| has initial risk priority number | 96 | doc_ra_001_risk_assessment_a063b6e7 · 5. Process-parameter risk ranking and study-type assignment · el0075:5842-6095 |
-| has normal operating range | 5–35 | doc_pcp_006_viral_inactivation_d4455ccf · 6.1 Factors, ranges and study type · el0085:450-539 |
-| has prospective severity | 4 | doc_ra_001_risk_assessment_a063b6e7 · 5. Process-parameter risk ranking and study-type assignment · el0075:5842-6095 |
-| has proven acceptable range | 5–35 | doc_pcr_006_viral_inactivation_57b04fdc · 4.1 Factors, ranges and the knowledge space · el0105:455-545 |
-| has range studied | 5–35 | doc_pcp_006_viral_inactivation_d4455ccf · 6.1 Factors, ranges and study type · el0085:450-539 |
-| has set-point | 20 | doc_pcp_006_viral_inactivation_d4455ccf · 6.1 Factors, ranges and study type · el0085:450-539 |
-| has study type | univariate | doc_pcp_006_viral_inactivation_d4455ccf · 6.1 Factors, ranges and study type · el0085:450-539 |
-| has unit | g/L | doc_pcp_006_viral_inactivation_d4455ccf · 6.1 Factors, ranges and study type · el0085:450-539 |
-| is classified because | No meaningful impact on the log-reduction or aggregate was observed | doc_pcr_006_viral_inactivation_57b04fdc · 8. Parameter classification · el0185:0-96 |
+| Predicate                        | Value                                                               | Source                                                                                                               |
+| -------------------------------- | ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| has assigned study type          | univariate                                                          | doc_ra_001_risk_assessment_a063b6e7 · 5. Process-parameter risk ranking and study-type assignment · el0075:5842-6095 |
+| has characterization priority    | Low                                                                 | doc_ra_001_risk_assessment_a063b6e7 · 5. Process-parameter risk ranking and study-type assignment · el0075:5842-6095 |
+| has final classification         | GPP                                                                 | doc_pcr_006_viral_inactivation_57b04fdc · 4.1 Factors, ranges and the knowledge space · el0105:455-545               |
+| has initial risk priority number | 96                                                                  | doc_ra_001_risk_assessment_a063b6e7 · 5. Process-parameter risk ranking and study-type assignment · el0075:5842-6095 |
+| has normal operating range       | 5–35                                                                | doc_pcp_006_viral_inactivation_d4455ccf · 6.1 Factors, ranges and study type · el0085:450-539                        |
+| has prospective severity         | 4                                                                   | doc_ra_001_risk_assessment_a063b6e7 · 5. Process-parameter risk ranking and study-type assignment · el0075:5842-6095 |
+| has proven acceptable range      | 5–35                                                                | doc_pcr_006_viral_inactivation_57b04fdc · 4.1 Factors, ranges and the knowledge space · el0105:455-545               |
+| has range studied                | 5–35                                                                | doc_pcp_006_viral_inactivation_d4455ccf · 6.1 Factors, ranges and study type · el0085:450-539                        |
+| has set-point                    | 20                                                                  | doc_pcp_006_viral_inactivation_d4455ccf · 6.1 Factors, ranges and study type · el0085:450-539                        |
+| has study type                   | univariate                                                          | doc_pcp_006_viral_inactivation_d4455ccf · 6.1 Factors, ranges and study type · el0085:450-539                        |
+| has unit                         | g/L                                                                 | doc_pcp_006_viral_inactivation_d4455ccf · 6.1 Factors, ranges and study type · el0085:450-539                        |
+| is classified because            | No meaningful impact on the log-reduction or aggregate was observed | doc_pcr_006_viral_inactivation_57b04fdc · 8. Parameter classification · el0185:0-96                                  |
 
 ## Evidence
 

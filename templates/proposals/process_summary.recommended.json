@@ -1,0 +1,814 @@
+{
+  "template": "process_summary",
+  "version": "1.0",
+  "wiki": "/home/moritz/Nextcloud/Datasets/nlp_reports/run_full_corpus/exports/wiki/wiki.json",
+  "fit": {
+    "facts": 1559,
+    "unplaced": 478,
+    "sections": {
+      "scope": 216,
+      "process": 421,
+      "quality": 245,
+      "evidence": 156,
+      "disagreements": 0,
+      "gaps": 43
+    }
+  },
+  "left_out": [
+    "material lot: 8 unplaced fact(s), below the minimum of 10, so no section was proposed",
+    "process performance measure: 3 unplaced fact(s), below the minimum of 10, so no section was proposed",
+    "univariate study: 3 unplaced fact(s), below the minimum of 10, so no section was proposed",
+    "company: 1 unplaced fact(s), below the minimum of 10, so no section was proposed",
+    "equipment: 1 unplaced fact(s), below the minimum of 10, so no section was proposed",
+    "42 further term(s) would each move 10 or more facts and are not proposed here. The fit report lists every one of them."
+  ],
+  "proposals": [
+    {
+      "kind": "add_section",
+      "source": "fit",
+      "title": "process parameter",
+      "detail": "254 fact(s) on process parameter pages reached no section. Write the section's purpose in `purpose` when you accept it. The count above assumes the heading 'process parameter' and no purpose; a purpose is routing vocabulary too, so the real section will capture more.",
+      "target": "",
+      "terms": [
+        "priority",
+        "type",
+        "multivariate",
+        "number",
+        "risk",
+        "assigned",
+        "characterization",
+        "prospective"
+      ],
+      "captures": 180,
+      "catch_all": false,
+      "evidence": [
+        {
+          "predicate": "has assigned study type",
+          "facts": 35,
+          "example": "A-Mab concentration has assigned study type univariate."
+        },
+        {
+          "predicate": "has characterization priority",
+          "facts": 35,
+          "example": "A-Mab concentration has characterization priority Low."
+        },
+        {
+          "predicate": "has initial risk priority number",
+          "facts": 35,
+          "example": "A-Mab concentration has initial risk priority number 96."
+        },
+        {
+          "predicate": "has prospective severity",
+          "facts": 35,
+          "example": "A-Mab concentration has prospective severity 4."
+        },
+        {
+          "predicate": "has study type",
+          "facts": 35,
+          "example": "A-Mab concentration has study type univariate."
+        }
+      ],
+      "verdict": "rename",
+      "note": "Risk assessment and study assignment",
+      "purpose": "State the initial risk ranking of each parameter and the study it was assigned to.",
+      "proposal_id": "tp_4c348792288d"
+    },
+    {
+      "kind": "add_section",
+      "source": "fit",
+      "title": "in-process attribute",
+      "detail": "154 fact(s) on in-process attribute pages reached no section. Write the section's purpose in `purpose` when you accept it. The count above assumes the heading 'in-process attribute' and no purpose; a purpose is routing vocabulary too, so the real section will capture more.",
+      "target": "",
+      "terms": [
+        "eluate",
+        "coefficient",
+        "response",
+        "determination",
+        "model",
+        "surface",
+        "mvm",
+        "retentive"
+      ],
+      "captures": 134,
+      "catch_all": false,
+      "evidence": [
+        {
+          "predicate": "has response-surface coefficient",
+          "facts": 20,
+          "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has response-surface coefficient 0.28."
+        },
+        {
+          "predicate": "has screening effect",
+          "facts": 17,
+          "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening effect 0.599."
+        },
+        {
+          "predicate": "has centre-point %CV",
+          "facts": 8,
+          "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has centre-point %CV 5.58."
+        },
+        {
+          "predicate": "has centre-point mean",
+          "facts": 8,
+          "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has centre-point mean 0.771."
+        },
+        {
+          "predicate": "has centre-point standard deviation",
+          "facts": 8,
+          "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has centre-point standard deviation 0.043."
+        }
+      ],
+      "verdict": "reject",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_fc023629c2f0"
+    },
+    {
+      "kind": "add_section",
+      "source": "fit",
+      "title": "deviation",
+      "detail": "30 fact(s) on deviation pages reached no section. Write the section's purpose in `purpose` when you accept it. The count above assumes the heading 'deviation' and no purpose; a purpose is routing vocabulary too, so the real section will capture more.",
+      "target": "",
+      "terms": [
+        "dev",
+        "008",
+        "003",
+        "disposition",
+        "verification",
+        "amv",
+        "detected",
+        "action"
+      ],
+      "captures": 38,
+      "catch_all": false,
+      "evidence": [
+        {
+          "predicate": "has disposition",
+          "facts": 5,
+          "example": "DEV-003-01 has disposition The run was retained."
+        },
+        {
+          "predicate": "was detected during",
+          "facts": 3,
+          "example": "DEV-008-01 was detected during load-material charge-variant verification by icIEF (AMV-3013)."
+        },
+        {
+          "predicate": "has corrective action",
+          "facts": 2,
+          "example": "DEV-008-01 has corrective action a hold time limit on the neutralized cation exchange pool."
+        },
+        {
+          "predicate": "has root cause",
+          "facts": 2,
+          "example": "DEV-008-01 has root cause an extended neutralized hold of the cation exchange pool."
+        },
+        {
+          "predicate": "does not resolve",
+          "facts": 1,
+          "example": "DEV-008-02 does not resolve differences in pool HCP smaller than that half-width."
+        }
+      ],
+      "verdict": "rename",
+      "note": "Deviations and their disposition",
+      "purpose": "List each deviation raised and how it was dispositioned.",
+      "proposal_id": "tp_e9e2fe218aaf"
+    },
+    {
+      "kind": "add_section",
+      "source": "fit",
+      "title": "transfer gap",
+      "detail": "13 fact(s) on transfer gap pages reached no section. Write the section's purpose in `purpose` when you accept it. The count above assumes the heading 'transfer gap' and no purpose; a purpose is routing vocabulary too, so the real section will capture more.",
+      "target": "",
+      "terms": [
+        "gap",
+        "transfer",
+        "status",
+        "open",
+        "facility",
+        "04",
+        "05",
+        "progress"
+      ],
+      "captures": 13,
+      "catch_all": false,
+      "evidence": [
+        {
+          "predicate": "has status",
+          "facts": 6,
+          "example": "GAP-01 has status Open."
+        },
+        {
+          "predicate": "has area",
+          "facts": 4,
+          "example": "GAP-01 has area Equipment."
+        },
+        {
+          "predicate": "has impact",
+          "facts": 2,
+          "example": "GAP-02 has impact Method bias between sites could confound the comparability assessment."
+        },
+        {
+          "predicate": "has description",
+          "facts": 1,
+          "example": "GAP-03 has description The Grafton commercial drug-substance facility and its utilities require qualification for A-Mab manufacture."
+        }
+      ],
+      "verdict": "reject",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_6ed042e59f79"
+    },
+    {
+      "kind": "add_section",
+      "source": "fit",
+      "title": "product",
+      "detail": "11 fact(s) on product pages reached no section. Write the section's purpose in `purpose` when you accept it. The count above assumes the heading 'product' and no purpose; a purpose is routing vocabulary too, so the real section will capture more.",
+      "target": "",
+      "terms": [
+        "37",
+        "kg",
+        "titre",
+        "75",
+        "affecting",
+        "critical",
+        "delivers",
+        "humanized"
+      ],
+      "captures": 9,
+      "catch_all": false,
+      "evidence": [
+        {
+          "predicate": "has nominal titre",
+          "facts": 2,
+          "example": "A-Mab has nominal titre 4.37 g/L."
+        },
+        {
+          "predicate": "delivers drug substance mass",
+          "facts": 1,
+          "example": "A-Mab delivers drug substance mass 54.6 kg."
+        },
+        {
+          "predicate": "has characterized process parameters",
+          "facts": 1,
+          "example": "A-Mab has characterized process parameters 37 process parameters."
+        },
+        {
+          "predicate": "has critical process parameters",
+          "facts": 1,
+          "example": "A-Mab has critical process parameters 21."
+        },
+        {
+          "predicate": "has drug substance delivered",
+          "facts": 1,
+          "example": "A-Mab has drug substance delivered 54.6 kg."
+        }
+      ],
+      "verdict": "reject",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_7c951cba778f"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'exchange'",
+      "detail": "No section names 'exchange'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "exchange"
+      ],
+      "captures": 125,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "DEV-008-01 has root cause an extended neutralized hold of the cation exchange pool.",
+          "entity_types": [
+            "deviation",
+            "in-process attribute",
+            "process parameter",
+            "process performance measure"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_3f569cc8b7fb"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'chromatography'",
+      "detail": "No section names 'chromatography'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "chromatography"
+      ],
+      "captures": 120,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "Eluate-pool aggregate (Cation Exchange Chromatography) is not released specifications.",
+          "entity_types": [
+            "in-process attribute",
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_a173fcb3a3b4"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'pool'",
+      "detail": "No section names 'pool'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "pool"
+      ],
+      "captures": 108,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "DEV-008-01 has root cause an extended neutralized hold of the cation exchange pool.",
+          "entity_types": [
+            "deviation",
+            "in-process attribute",
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_30f5a7cedc18"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'load'",
+      "detail": "No section names 'load'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "load"
+      ],
+      "captures": 84,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "DEV-008-01 has summary Non-representative (deamidated) load in the first DoE execution.",
+          "entity_types": [
+            "deviation",
+            "in-process attribute",
+            "material lot",
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_254160279923"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'factor'",
+      "detail": "No section names 'factor'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "factor"
+      ],
+      "captures": 82,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "MVM log reduction factor (Anion Exchange Chromatography) has centre-point mean 4.9.",
+          "entity_types": [
+            "in-process attribute",
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_d06063cf2248"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'hcp'",
+      "detail": "No section names 'hcp'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "hcp"
+      ],
+      "captures": 74,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "DEV-008-01 has observed pool HCP 150 ng/mg.",
+          "entity_types": [
+            "deviation",
+            "in-process attribute",
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_4fcd9b67bb61"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'anion'",
+      "detail": "No section names 'anion'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "anion"
+      ],
+      "captures": 65,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "Eluate-pool HCP determines the impurity load presented to the cation- and anion-exchange steps.",
+          "entity_types": [
+            "in-process attribute",
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_614fdcbb0e34"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'log'",
+      "detail": "No section names 'log'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "log"
+      ],
+      "captures": 62,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "MVM log reduction factor (Anion Exchange Chromatography) has centre-point mean 4.9.",
+          "entity_types": [
+            "in-process attribute",
+            "process parameter",
+            "univariate study"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_d28b4762c673"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'reduction'",
+      "detail": "No section names 'reduction'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "reduction"
+      ],
+      "captures": 62,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "MVM log reduction factor (Anion Exchange Chromatography) has centre-point mean 4.9.",
+          "entity_types": [
+            "in-process attribute",
+            "process parameter",
+            "univariate study"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_32ea10e63d23"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'cation'",
+      "detail": "No section names 'cation'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "cation"
+      ],
+      "captures": 60,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "DEV-008-01 has root cause an extended neutralized hold of the cation exchange pool.",
+          "entity_types": [
+            "deviation",
+            "in-process attribute",
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_bfc50cef9901"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'screening'",
+      "detail": "No section names 'screening'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "screening"
+      ],
+      "captures": 59,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has screening model coefficient of determination 0.973.",
+          "entity_types": [
+            "in-process attribute",
+            "material lot",
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_47a9009ee4e8"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'ph'",
+      "detail": "No section names 'ph'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "ph"
+      ],
+      "captures": 46,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "DEV-008-03 has released pH 7.32.",
+          "entity_types": [
+            "deviation",
+            "in-process attribute",
+            "material lot",
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_54c1a2989791"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'filtration'",
+      "detail": "No section names 'filtration'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "filtration"
+      ],
+      "captures": 44,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "MVM log reduction factor (Small-Virus Retentive Filtration) is not released specifications.",
+          "entity_types": [
+            "in-process attribute",
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_12048b48bcec"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'initial'",
+      "detail": "No section names 'initial'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "initial"
+      ],
+      "captures": 41,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "A-Mab concentration has initial risk priority number 96.",
+          "entity_types": [
+            "process parameter",
+            "univariate study"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_a78b81c661f3"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'deviation'",
+      "detail": "No section names 'deviation'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "deviation"
+      ],
+      "captures": 38,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "DEV-003-01 has offset 6.5 mmHg below the offline reference.",
+          "entity_types": [
+            "deviation",
+            "in-process attribute"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_a23252b9a42b"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'severity'",
+      "detail": "No section names 'severity'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "severity"
+      ],
+      "captures": 35,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "A-Mab concentration has prospective severity 4.",
+          "entity_types": [
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_e99fb4d713bb"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'elution'",
+      "detail": "No section names 'elution'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "elution"
+      ],
+      "captures": 32,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has active factors Protein load, elution pH and the elution stop-collect.",
+          "entity_types": [
+            "in-process attribute",
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_c7832100ca9d"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'point'",
+      "detail": "No section names 'point'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "point"
+      ],
+      "captures": 28,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "DEV-003-02 has disposition the batch remains a valid centre point and it was retained.",
+          "entity_types": [
+            "deviation",
+            "in-process attribute",
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_72efc72e2aa4"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'protein'",
+      "detail": "No section names 'protein'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "protein"
+      ],
+      "captures": 28,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "Eluate-pool aggregate (Cation Exchange Chromatography) has active factors Protein load, elution pH and the elution stop-collect.",
+          "entity_types": [
+            "in-process attribute",
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_3aa6f4960500"
+    },
+    {
+      "kind": "add_terms",
+      "source": "fit",
+      "title": "cover the term 'virus'",
+      "detail": "No section names 'virus'. Name the section that should cover it in `note`, or reject it.",
+      "target": "",
+      "terms": [
+        "virus"
+      ],
+      "captures": 28,
+      "catch_all": false,
+      "evidence": [
+        {
+          "example": "MVM log reduction factor (Small-Virus Retentive Filtration) is not released specifications.",
+          "entity_types": [
+            "in-process attribute",
+            "process parameter"
+          ]
+        }
+      ],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_977df1df5c32"
+    },
+    {
+      "kind": "retire_section",
+      "source": "fit",
+      "title": "retire 'Where the documents disagree'",
+      "detail": "Section 'disagreements' captured no fact. Either the corpus says nothing about it, which is worth stating in the report, or its vocabulary cannot route. Its routing terms are: citations, different, disagree, dispute, every, list, place, says, state, subject, things, what.",
+      "target": "disagreements",
+      "terms": [],
+      "captures": 0,
+      "catch_all": false,
+      "evidence": [],
+      "verdict": "reject",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_181d78602f65"
+    },
+    {
+      "kind": "observation",
+      "source": "assistant",
+      "title": "The section 'What these documents do not establish' holds 43 facts and 40 of them arrived on the routing term 'set'. Tha",
+      "detail": "The section 'What these documents do not establish' holds 43 facts and 40 of them arrived on the routing term 'set'. That term comes from the must_cover phrase 'any claim made without evidence in this document set', and it matches every 'has set-point' fact in the corpus. The section is 93 percent set-points. Reword the phrase so it does not contribute the word 'set' as a routing term, for example 'any claim these documents make without evidence'.",
+      "target": "",
+      "terms": [],
+      "captures": 0,
+      "catch_all": false,
+      "evidence": [],
+      "verdict": "",
+      "note": "",
+      "purpose": "",
+      "proposal_id": "tp_9e0af0f51ef0"
+    }
+  ]
+}
